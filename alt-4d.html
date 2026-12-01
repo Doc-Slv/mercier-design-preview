@@ -733,9 +733,9 @@
     .alt .alt-hero-media .photo-tag { margin-top: 10px; }
 
     /* Grille des sections : introduction asymétrique, contenus pleine largeur */
-    .alt .section > .container { display: grid; grid-template-columns: repeat(12, 1fr); gap: clamp(26px, 3vw, 44px) clamp(24px, 3vw, 40px); align-items: start; }
-    .alt .section-intro { grid-column: 1 / span 7; }
-    .alt .section > .container > *:not(.section-intro) { grid-column: 1 / -1; }
+    .alt .section > .container:has(.section-intro) { display: grid; grid-template-columns: repeat(12, 1fr); gap: clamp(26px, 3vw, 44px) clamp(24px, 3vw, 40px); align-items: start; }
+    .alt .section > .container:has(.section-intro) > .section-intro { grid-column: 1 / span 7; }
+    .alt .section > .container:has(.section-intro) > *:not(.section-intro) { grid-column: 1 / -1; }
     .alt .section-intro h2 { margin-top: 0; font-family: var(--font-display); font-size: clamp(1.8rem, 2.8vw, 2.6rem); line-height: 1.12; letter-spacing: -.01em; }
 
     /* Bandeau de preuves : fiches numérotées */
@@ -746,7 +746,7 @@
 
     @media (max-width: 900px) {
       .alt .alt-hero-copy { grid-column: 1 / -1; }
-      .alt .section-intro { grid-column: 1 / -1; }
+      .alt .section > .container:has(.section-intro) > .section-intro { grid-column: 1 / -1; }
       .alt .proof-grid { grid-template-columns: 1fr 1fr; }
       .alt .proof-cell { padding: 20px 16px; border-top: 1px solid var(--border); }
       .alt .proof-cell:nth-child(odd) { padding-left: 0; border-left: 0; }
@@ -759,9 +759,10 @@
     .alt-d .alt-hero-copy { grid-column: 1 / span 5; }
     .alt-d .alt-stack { grid-column: 7 / span 6; display: grid; gap: 14px; }
     .alt-d .alt-stack figure { margin: 0; }
-    .alt-d .section-intro { grid-column: 1 / span 5; }
+    .alt-d .section > .container:has(.section-intro) > .section-intro { grid-column: 1 / span 5; }
     .alt-d main { counter-reset: altsection; }
-    .alt-d .section { counter-increment: altsection; border-top: 1px solid var(--border); }
+    .alt-d .section:has(.section-intro) { counter-increment: altsection; }
+    .alt-d .section { border-top: 1px solid var(--border); }
     .alt-d .section-intro h2::before { content: "0" counter(altsection) " — "; font-family: var(--font-body); font-size: .46em; letter-spacing: .14em; color: var(--accent); vertical-align: .38em; }
     .alt-d .proof-band { order: 1; }
     .alt-d #peinture { order: 2; }
