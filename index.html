@@ -666,6 +666,11 @@
       .alt-card-preview { height: 420px; }
       .alt-card-preview iframe { width: 100%; height: 100%; transform: none; }
     }
+
+    /* Comparateur : groupes de declinaisons */
+    .stage-groups { display: grid; gap: 14px; flex: 1 1 520px; }
+    .stage-group { display: grid; gap: 8px; }
+    .stage-group-label { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-muted); }
   </style>
 </head>
 <body>
@@ -981,7 +986,10 @@
         <h2>Tester les déclinaisons en taille réelle (ordinateur &amp; mobile).</h2>
 
         <div class="stage-toolbar">
-          <div class="stage-tabs" role="group" aria-label="Sélectionner une déclinaison à prévisualiser">
+          <div class="stage-groups">
+            <div class="stage-group">
+              <span class="stage-group-label">Déclinaisons Palette 4</span>
+              <div class="stage-tabs" role="group" aria-label="Déclinaisons de la Palette 4 à prévisualiser">
             <button type="button" class="stage-tab" data-stage-src="palette-4a.html" data-stage-label="4A — Blanc Pur & Taupe" aria-pressed="true">
               <span class="hex-dot" style="background: #F4F3F1;"></span>4A · Blanc &amp; Taupe
             </button>
@@ -997,6 +1005,37 @@
             <button type="button" class="stage-tab" data-stage-src="palette-4.html" data-stage-label="Palette 4 Originale — Lin & Taupe" aria-pressed="false">
               <span class="hex-dot" style="background: #F2E9DC;"></span>P4 Originale
             </button>
+              </div>
+            </div>
+            <div class="stage-group">
+              <span class="stage-group-label">Autres déclinaisons — autre composition</span>
+              <div class="stage-tabs" role="group" aria-label="Autres déclinaisons à prévisualiser">
+            <button type="button" class="stage-tab" data-stage-src="alt-4a.html" data-stage-label="4A — Trait d'union (autre composition)" aria-pressed="false">
+              <span class="hex-dot" style="background: #F4F3F1;"></span>Alt 4A · Trait d’union
+            </button>
+            <button type="button" class="stage-tab" data-stage-src="alt-4b.html" data-stage-label="4B — Grand angle (autre composition)" aria-pressed="false">
+              <span class="hex-dot" style="background: #F1F2F4;"></span>Alt 4B · Grand angle
+            </button>
+            <button type="button" class="stage-tab" data-stage-src="alt-4c.html" data-stage-label="4C — Ruban (autre composition)" aria-pressed="false">
+              <span class="hex-dot" style="background: #ECEAE6;"></span>Alt 4C · Ruban
+            </button>
+            <button type="button" class="stage-tab" data-stage-src="alt-4d.html" data-stage-label="4D — Stratification (autre composition)" aria-pressed="false">
+              <span class="hex-dot" style="background: #EEF2F3;"></span>Alt 4D · Stratification
+            </button>
+            <button type="button" class="stage-tab" data-stage-src="alt-4e.html" data-stage-label="4E — Rouge Brique (nouvelle combinaison)" aria-pressed="false">
+              <span class="hex-dot" style="background: #8E0F17;"></span>Alt 4E · Rouge Brique
+            </button>
+            <button type="button" class="stage-tab" data-stage-src="alt-4f.html" data-stage-label="4F — Graphite Pur (nouvelle combinaison)" aria-pressed="false">
+              <span class="hex-dot" style="background: #F4F4F3;"></span>Alt 4F · Graphite Pur
+            </button>
+            <button type="button" class="stage-tab" data-stage-src="alt-4g.html" data-stage-label="4G — Acier & Craie (nouvelle combinaison)" aria-pressed="false">
+              <span class="hex-dot" style="background: #EFF2F4;"></span>Alt 4G · Acier &amp; Craie
+            </button>
+            <button type="button" class="stage-tab" data-stage-src="alt-4h.html" data-stage-label="4H — Craie & Encre (nouvelle combinaison)" aria-pressed="false">
+              <span class="hex-dot" style="background: #F0EFEC;"></span>Alt 4H · Craie &amp; Encre
+            </button>
+              </div>
+            </div>
           </div>
 
           <div class="stage-controls">
