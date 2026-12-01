@@ -1,0 +1,1478 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mercier Peinture et Rénovation — Peintre &amp; Plâtrier à Saint-Julien-en-Genevois</title>
+  <meta name="description" content="Peinture intérieure et extérieure, préparation des supports, plâtrerie, placo et sols à Saint-Julien-en-Genevois, Viry et Pays de Gex. Réponse sous 48 h.">
+  <link rel="stylesheet" href="site-core.css">
+  <style>
+    /* ==========================================================================
+       PALETTE 1 — ATELIER CONTEMPORAIN (Architecture & Précision)
+       Strict Palette: #B1141E, #2457D6, #FFD35A, #DCEEFF, #FFFAF1, #202B3A
+       Typography: Archivo (Display) + Work Sans (Body)
+       ========================================================================== */
+    :root {
+      --bg: #FFFAF1;
+      --surface: #FFFFFF;
+      --surface-alt: #DCEEFF;
+      --surface-dark: #202B3A;
+      --ink: #202B3A;
+      --ink-muted: #465264;
+      --on-ink: #FFFAF1;
+      --accent: #B1141E;
+      --accent-hover: #910F18;
+      --cobalt: #2457D6;
+      --cobalt-hover: #1C44AD;
+      --sun: #FFD35A;
+      --border: rgba(32, 43, 58, 0.13);
+      --border-strong: rgba(32, 43, 58, 0.24);
+      --focus-ring: #2457D6;
+
+      --font-display: "Archivo", "Arial Narrow", sans-serif;
+      --font-body: "Work Sans", system-ui, -apple-system, sans-serif;
+
+      --radius-btn: 6px;
+      --radius-input: 6px;
+      --radius-card: 10px;
+      --container-max: 1280px;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-display);
+      color: var(--ink);
+      margin: 0;
+    }
+
+    h1 {
+      font-size: clamp(2.5rem, 4.6vw, 4.15rem);
+      font-weight: 700;
+      line-height: 1.04;
+      letter-spacing: -0.03em;
+    }
+
+    h2 {
+      font-size: clamp(1.85rem, 3vw, 2.75rem);
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+    }
+
+    h3 {
+      font-size: clamp(1.25rem, 1.6vw, 1.45rem);
+      font-weight: 600;
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+    }
+
+    p {
+      margin: 0;
+      max-width: 64ch;
+    }
+
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-body);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--cobalt);
+    }
+
+    .kicker::before {
+      content: "";
+      width: 24px;
+      height: 2px;
+      background: var(--accent);
+      flex: none;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 50px;
+      padding: 0 24px;
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      border-radius: var(--radius-btn);
+      border: 1.5px solid transparent;
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background: var(--ink);
+      color: #FFFFFF;
+    }
+    .btn-secondary:hover {
+      background: var(--cobalt);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--ink);
+      border-color: var(--border-strong);
+    }
+    .btn-outline:hover {
+      border-color: var(--cobalt);
+      background: var(--surface-alt);
+    }
+
+    .btn-sun {
+      background: var(--sun);
+      color: var(--ink);
+      border-color: var(--sun);
+    }
+    .btn-sun:hover {
+      background: #F4C442;
+      transform: translateY(-1px);
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 600;
+      background: rgba(255, 250, 241, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      transition: box-shadow 0.2s ease;
+    }
+
+    .site-header.is-scrolled {
+      box-shadow: 0 8px 28px rgba(32, 43, 58, 0.08);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      min-height: 78px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 6px;
+      background: var(--ink);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      overflow: hidden;
+      flex: none;
+    }
+
+    .brand-mark span:first-child { background: var(--cobalt); }
+    .brand-mark span:nth-child(2) { background: var(--accent); }
+    .brand-mark span:nth-child(3) { background: var(--sun); }
+    .brand-mark span:nth-child(4) { background: var(--ink); }
+
+    .brand-text {
+      display: grid;
+      gap: 1px;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      line-height: 1.05;
+      color: var(--ink);
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      letter-spacing: 0.02em;
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .header-nav a {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink);
+      padding: 8px 0;
+      position: relative;
+    }
+
+    .header-nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 2px;
+      height: 2px;
+      background: var(--cobalt);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.2s ease;
+    }
+
+    .header-nav a:hover::after {
+      transform: scaleX(1);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .phone-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 0 16px;
+      border-radius: var(--radius-btn);
+      background: var(--surface-alt);
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 15px;
+      white-space: nowrap;
+      transition: background-color 0.2s ease;
+    }
+    .phone-link:hover {
+      background: #C9E3FD;
+    }
+
+    .menu-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 46px;
+      height: 46px;
+      border: 1.5px solid var(--border-strong);
+      border-radius: var(--radius-btn);
+      background: var(--surface);
+      color: var(--ink);
+    }
+
+    /* Hero */
+    .hero {
+      padding: clamp(44px, 6vw, 84px) 0 clamp(56px, 7vw, 96px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: clamp(32px, 5vw, 64px);
+      align-items: center;
+    }
+
+    .hero-content {
+      display: grid;
+      gap: 24px;
+    }
+
+    .hero-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .sun-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 4px;
+      background: var(--sun);
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .hero-lead {
+      font-size: clamp(1.06rem, 1.35vw, 1.2rem);
+      line-height: 1.6;
+      color: var(--ink-muted);
+      max-width: 52ch;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      padding-top: 4px;
+    }
+
+    .hero-promise {
+      padding: 18px 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--cobalt);
+      border-radius: var(--radius-card);
+      display: grid;
+      gap: 4px;
+    }
+
+    .hero-promise strong {
+      font-size: 14px;
+      color: var(--cobalt);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .hero-promise p {
+      font-size: 15px;
+      color: var(--ink);
+    }
+
+    .hero-visual {
+      display: grid;
+      gap: 16px;
+    }
+
+    .hero-main-photo {
+      border-radius: var(--radius-card);
+      border: 1px solid var(--border);
+    }
+
+    .hero-sub-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 16px;
+      align-items: stretch;
+    }
+
+    .hero-inset-photo {
+      border-radius: var(--radius-card);
+      border: 1px solid var(--border);
+    }
+
+    .hero-stat-card {
+      background: var(--cobalt);
+      color: #FFFFFF;
+      border-radius: var(--radius-card);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .hero-stat-card .stat-big {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 3vw, 2.75rem);
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -0.02em;
+      color: var(--sun);
+    }
+
+    .hero-stat-card .stat-label {
+      font-size: 14px;
+      line-height: 1.45;
+      color: #FFFFFF;
+    }
+
+    /* Trust Strip */
+    .trust-band {
+      background: var(--surface-dark);
+      color: var(--on-ink);
+      padding: 40px 0;
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .trust-item {
+      display: grid;
+      gap: 8px;
+      padding-left: 18px;
+      border-left: 2px solid rgba(255, 211, 90, 0.55);
+    }
+
+    .trust-val {
+      font-family: var(--font-display);
+      font-size: clamp(1.35rem, 1.9vw, 1.65rem);
+      font-weight: 700;
+      color: var(--sun);
+      line-height: 1.15;
+    }
+
+    .trust-desc {
+      font-size: 14px;
+      line-height: 1.5;
+      color: rgba(255, 250, 241, 0.86);
+    }
+
+    /* Sections */
+    .section {
+      padding: clamp(64px, 8vw, 112px) 0;
+    }
+
+    .section-ice {
+      background: var(--surface-alt);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-white {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      display: grid;
+      gap: 14px;
+      margin-bottom: clamp(32px, 4vw, 52px);
+      max-width: 760px;
+    }
+
+    .section-head p {
+      font-size: 17px;
+      color: var(--ink-muted);
+    }
+
+    /* Peinture Dominant Section */
+    .paint-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+      gap: clamp(32px, 5vw, 60px);
+      align-items: start;
+    }
+
+    .paint-pillars {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 28px;
+    }
+
+    .pillar-card {
+      padding: 22px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      display: grid;
+      gap: 8px;
+    }
+
+    .pillar-num {
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+    }
+
+    .pillar-card p {
+      font-size: 15px;
+      color: var(--ink-muted);
+    }
+
+    /* Paint Choice Interactive Module */
+    .finishes-box {
+      margin-top: 40px;
+      padding: clamp(24px, 3.5vw, 36px);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      display: grid;
+      gap: 20px;
+    }
+
+    .finish-tabs-bar .finish-tab[aria-selected="true"] {
+      background: var(--cobalt);
+      border-color: var(--cobalt);
+      color: #FFFFFF;
+    }
+
+    .finish-panel-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 0.85fr);
+      gap: 24px;
+      align-items: center;
+    }
+
+    .finish-spec-list {
+      margin: 14px 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 15px;
+    }
+
+    .finish-spec-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .finish-spec-list .od-icon {
+      color: var(--cobalt);
+      margin-top: 4px;
+    }
+
+    .eco-note {
+      margin-top: 12px;
+      padding: 12px 14px;
+      background: var(--bg);
+      border-radius: 6px;
+      font-size: 13px;
+      color: var(--ink-muted);
+      border: 1px solid var(--border);
+    }
+
+    /* Complementary Trades */
+    .trades-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px;
+    }
+
+    .trade-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      overflow: hidden;
+      display: grid;
+      grid-template-rows: auto 1fr;
+    }
+
+    .trade-body {
+      padding: clamp(24px, 3vw, 34px);
+      display: grid;
+      gap: 14px;
+      align-content: start;
+    }
+
+    .trade-list {
+      margin: 4px 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 15px;
+      color: var(--ink-muted);
+    }
+
+    .trade-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .trade-list .od-icon {
+      color: var(--accent);
+    }
+
+    /* Turnkey Single-Room Case Study + Before/After */
+    .turnkey-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      gap: clamp(32px, 5vw, 60px);
+      align-items: center;
+    }
+
+    .steps-stack {
+      display: grid;
+      gap: 16px;
+      margin-top: 24px;
+    }
+
+    .step-row {
+      display: grid;
+      grid-template-columns: 48px minmax(0, 1fr);
+      gap: 16px;
+      padding: 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      align-items: start;
+    }
+
+    .step-badge {
+      width: 48px;
+      height: 48px;
+      border-radius: 8px;
+      background: var(--surface-alt);
+      color: var(--cobalt);
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .step-row p {
+      font-size: 15px;
+      color: var(--ink-muted);
+      margin-top: 4px;
+    }
+
+    .ba-caption {
+      margin-top: 12px;
+      font-size: 13px;
+      color: var(--ink-muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* Zone & Audiences */
+    .zone-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+      gap: 32px;
+      align-items: stretch;
+    }
+
+    .communes-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      padding: clamp(24px, 3.5vw, 38px);
+      display: grid;
+      gap: 20px;
+      align-content: start;
+    }
+
+    .communes-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .commune-tag {
+      padding: 10px 16px;
+      border-radius: 6px;
+      background: var(--surface-alt);
+      color: var(--ink);
+      font-weight: 600;
+      font-size: 15px;
+      border: 1px solid rgba(36, 87, 214, 0.22);
+    }
+
+    .commune-tag.is-primary {
+      background: var(--ink);
+      color: #FFFFFF;
+      border-color: var(--ink);
+    }
+
+    .commune-tag.is-dev {
+      background: var(--sun);
+      color: var(--ink);
+      border-color: transparent;
+    }
+
+    .audience-card {
+      background: var(--surface-dark);
+      color: var(--on-ink);
+      border-radius: var(--radius-card);
+      padding: clamp(24px, 3.5vw, 38px);
+      display: grid;
+      gap: 18px;
+      align-content: start;
+    }
+
+    .audience-card h3 {
+      color: #FFFFFF;
+    }
+
+    .audience-item {
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 250, 241, 0.16);
+      display: grid;
+      gap: 4px;
+    }
+
+    .audience-item strong {
+      color: var(--sun);
+      font-size: 15px;
+    }
+
+    .audience-item p {
+      font-size: 14px;
+      color: rgba(255, 250, 241, 0.85);
+    }
+
+    /* FAQ + Quote */
+    .quote-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+      gap: clamp(32px, 5vw, 60px);
+      align-items: start;
+    }
+
+    .contact-panel {
+      background: var(--surface-dark);
+      color: var(--on-ink);
+      padding: clamp(28px, 3.5vw, 40px);
+      border-radius: var(--radius-card);
+      display: grid;
+      gap: 24px;
+      position: sticky;
+      top: 104px;
+    }
+
+    .contact-panel h2,
+    .contact-panel h3 {
+      color: #FFFFFF;
+    }
+
+    .contact-phone-box {
+      padding: 20px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      display: grid;
+      gap: 10px;
+    }
+
+    .contact-phone-num {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 2.5vw, 2.25rem);
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--sun);
+    }
+
+    .quote-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      padding: clamp(24px, 3.5vw, 42px);
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--surface-dark);
+      color: rgba(255, 250, 241, 0.82);
+      padding: 56px 0 36px;
+      border-top: 4px solid var(--accent);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 36px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid rgba(255, 250, 241, 0.14);
+    }
+
+    .footer-title {
+      font-family: var(--font-display);
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--sun);
+      margin-bottom: 14px;
+    }
+
+    .footer-links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 8px;
+      font-size: 14px;
+    }
+
+    .footer-links a:hover {
+      color: #FFFFFF;
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      padding-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      font-size: 13px;
+      color: rgba(255, 250, 241, 0.68);
+    }
+
+    .footer-portal-link {
+      color: var(--sun);
+      font-weight: 600;
+    }
+
+    @media (max-width: 1024px) {
+      .header-nav,
+      .header-actions .btn-primary {
+        display: none;
+      }
+      .menu-toggle {
+        display: inline-flex;
+      }
+      .hero-grid,
+      .paint-layout,
+      .finish-panel-grid,
+      .turnkey-grid,
+      .zone-grid,
+      .quote-layout {
+        grid-template-columns: 1fr;
+      }
+      .trust-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .contact-panel {
+        position: static;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .header-actions .phone-link {
+        display: none;
+      }
+      .hero-sub-grid,
+      .paint-pillars,
+      .trades-grid,
+      .trust-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-cta-row .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <!-- Header -->
+  <header class="site-header" data-site-header>
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Mercier Peinture et Rénovation — Accueil">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+        <span class="brand-text">
+          <span class="brand-name">Mercier</span>
+          <span class="brand-sub">Peinture &amp; Rénovation · Saint-Julien</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Navigation principale">
+        <a href="#peinture">Peinture &amp; finitions</a>
+        <a href="#platrerie-sols">Plâtrerie &amp; sols</a>
+        <a href="#projet-complet">Pièce clé en main</a>
+        <a href="#zone">Zone d’intervention</a>
+        <a href="#faq">Questions</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+33652883363" class="phone-link" aria-label="Appeler le 06 52 88 33 63">
+          <svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span class="od-nowrap">06 52 88 33 63</span>
+        </a>
+        <a href="#devis" class="btn btn-primary">Demander un devis</a>
+        <button type="button" class="menu-toggle" data-menu-open aria-expanded="false" aria-controls="drawer-nav" aria-label="Ouvrir le menu">
+          <svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="drawer-nav" class="mobile-drawer" data-mobile-drawer hidden>
+    <div class="mobile-drawer-panel" role="dialog" aria-modal="true" aria-label="Menu de navigation">
+      <div class="mobile-drawer-head">
+        <span class="brand-name">Mercier</span>
+        <button type="button" class="mobile-drawer-close" data-menu-close aria-label="Fermer le menu">
+          <svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <nav class="mobile-drawer-nav">
+        <a href="#peinture">Peinture &amp; finitions</a>
+        <a href="#platrerie-sols">Plâtrerie &amp; sols</a>
+        <a href="#projet-complet">Pièce clé en main</a>
+        <a href="#zone">Zone d’intervention</a>
+        <a href="#faq">Questions fréquentes</a>
+        <a href="#devis">Demander un devis</a>
+      </nav>
+      <div class="mobile-drawer-actions">
+        <a href="tel:+33652883363" class="btn btn-primary">Appeler le 06 52 88 33 63</a>
+        <a href="#devis" class="btn btn-secondary" data-menu-close>Demander un devis</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="contenu">
+    <!-- Hero -->
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-meta-row">
+            <span class="kicker">Saint-Julien-en-Genevois &amp; alentours</span>
+            <span class="sun-pill">Réponse sous 48 h</span>
+          </div>
+
+          <h1>Peinture, plâtrerie et rénovation intérieure soignée.</h1>
+
+          <p class="hero-lead">Nous préparons, lissons et peignons votre logement avant un emménagement ou dans le cadre d’une rénovation. Un travail propre, précis, mené par un artisan peintre diplômé avec 12 ans de métier.</p>
+
+          <div class="hero-cta-row">
+            <a href="tel:+33652883363" class="btn btn-primary">
+              <svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>Appeler · <span class="od-nowrap">06 52 88 33 63</span></span>
+            </a>
+            <a href="#devis" class="btn btn-secondary">Demander un devis</a>
+          </div>
+
+          <div class="hero-promise">
+            <strong>Notre engagement délai</strong>
+            <p>Nous vous répondons sous 48 h. Lorsque le projet est suffisamment détaillé, nous pouvons établir le devis dans ce délai.</p>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="photo-frame hero-main-photo">
+            <img class="od-media od-media-cover" style="--od-ratio: 16 / 9;" src="assets/stock/hero-modern.jpg" width="1400" height="788" alt="Salon lumineux aux murs blancs fraîchement peints et boiseries soignées">
+            <figcaption class="photo-tag">Visuel d’illustration · Finition mate</figcaption>
+          </figure>
+          <div class="hero-sub-grid">
+            <figure class="photo-frame hero-inset-photo">
+              <img class="od-media od-media-cover" style="--od-ratio: 3 / 2;" src="assets/stock/painter-craft.jpg" width="1200" height="800" alt="Application régulière de peinture intérieure au rouleau sur mur préparé">
+              <figcaption class="photo-tag">Illustration · Application soignée</figcaption>
+            </figure>
+            <div class="hero-stat-card">
+              <span class="stat-big">12 ans</span>
+              <span class="stat-label">d’expérience terrain · CAP &amp; Bac Pro Peinture · Matériel pro avec aspiration</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Band -->
+    <section class="trust-band" aria-label="Nos garanties métier">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <span class="trust-val">12 ans d’expérience</span>
+          <p class="trust-desc">Des chantiers de peinture intérieure, extérieure et rénovation menés avec constance.</p>
+        </div>
+        <div class="trust-item">
+          <span class="trust-val">CAP &amp; Bac Pro Peinture</span>
+          <p class="trust-desc">Un savoir-faire diplômé sur les supports anciens comme sur les murs neufs.</p>
+        </div>
+        <div class="trust-item">
+          <span class="trust-val">Chantier avec aspiration</span>
+          <p class="trust-desc">Matériel professionnel aspirant pour poncer proprement et limiter la poussière.</p>
+        </div>
+        <div class="trust-item">
+          <span class="trust-val">Réponse sous 48 h</span>
+          <p class="trust-desc">Devis établi sous 48 h dès que votre projet comporte les informations nécessaires.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Craft: Peinture -->
+    <section id="peinture" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Cœur de métier</span>
+          <h2>Peinture intérieure, extérieure et préparation minutieuse des supports.</h2>
+          <p>Une belle peinture tient avant tout à la qualité du fond. Nous consacrons le temps nécessaire au rebouchage, au ratissage et au ponçage aspiré avant la première couche de finition.</p>
+        </div>
+
+        <div class="paint-layout">
+          <div>
+            <figure class="photo-frame" style="border-radius: var(--radius-card); border: 1px solid var(--border);">
+              <img class="od-media od-media-cover" style="--od-ratio: 16 / 9;" src="assets/enduit-clair.jpg" width="1200" height="674" alt="Mur lissé à l'enduit clair prêt pour la mise en peinture">
+              <figcaption class="photo-tag">Illustration · Lissage et préparation de support</figcaption>
+            </figure>
+
+            <div class="paint-pillars">
+              <article class="pillar-card">
+                <span class="pillar-num">01 · PRÉPARATION</span>
+                <h3>Protection, rebouchage &amp; lissage</h3>
+                <p>Bâchage complet des sols et menuiseries, reprise des fissures, ratissage d’enduit et ponçage avec aspiration.</p>
+              </article>
+              <article class="pillar-card">
+                <span class="pillar-num">02 · PEINTURE INTÉRIEURE</span>
+                <h3>Murs, plafonds et boiseries</h3>
+                <p>Application soignée sur pièces de vie, chambres, cages d’escalier, portes et plinthes avec découpes franches.</p>
+              </article>
+              <article class="pillar-card">
+                <span class="pillar-num">03 · FINITIONS DÉCORATIVES</span>
+                <h3>Enduits &amp; matières murales</h3>
+                <p>Effets minéraux, murs d’accent et enduits décoratifs sélectionnés selon la lumière naturelle de votre pièce.</p>
+              </article>
+              <article class="pillar-card">
+                <span class="pillar-num">04 · EXTÉRIEUR</span>
+                <h3>Boiseries, dessous de toit &amp; façades</h3>
+                <p>Remise en état et mise en peinture des volets, avant-toits, garde-corps et surfaces extérieures exposées.</p>
+              </article>
+            </div>
+          </div>
+
+          <div>
+            <div class="finishes-box" data-tabs>
+              <div>
+                <span class="kicker">Conseil technique</span>
+                <h3 style="margin-top: 8px;">Choisir la bonne peinture selon chaque pièce</h3>
+                <p style="margin-top: 8px; font-size: 15px; color: var(--ink-muted);">Nous adaptons la gamme et l’aspect à l’usage réel du support : lumière rasante, passage quotidien ou humidité.</p>
+              </div>
+
+              <div class="finish-tabs-bar" role="tablist" aria-label="Types de finitions peinture">
+                <button type="button" class="finish-tab" role="tab" id="tab-mat" aria-selected="true" aria-controls="panel-mat">Mat profond</button>
+                <button type="button" class="finish-tab" role="tab" id="tab-velours" aria-selected="false" aria-controls="panel-velours" tabindex="-1">Velours</button>
+                <button type="button" class="finish-tab" role="tab" id="tab-satin" aria-selected="false" aria-controls="panel-satin" tabindex="-1">Satin résistant</button>
+                <button type="button" class="finish-tab" role="tab" id="tab-deco" aria-selected="false" aria-controls="panel-deco" tabindex="-1">Enduits déco</button>
+              </div>
+
+              <div id="panel-mat" class="finish-panel" role="tabpanel" aria-labelledby="tab-mat">
+                <h4>Idéal pour les plafonds et les séjours lumineux</h4>
+                <p style="margin-top: 6px; font-size: 15px; color: var(--ink-muted);">Le mat absorbe la lumière, gomme les légers reflets et offre un rendu calme et contemporain sur les grandes surfaces.</p>
+                <ul class="finish-spec-list">
+                  <li><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Rendu sans trace de reprise sur plafonds et grands murs</span></li>
+                  <li><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Mise en valeur des teintes claires comme des murs colorés</span></li>
+                </ul>
+              </div>
+
+              <div id="panel-velours" class="finish-panel" role="tabpanel" aria-labelledby="tab-velours" hidden>
+                <h4>L’équilibre parfait pour salons, chambres et couloirs</h4>
+                <p style="margin-top: 6px; font-size: 15px; color: var(--ink-muted);">Doux à l’œil comme un mat mais beaucoup plus facile à entretenir au quotidien, c’est notre finition la plus polyvalente.</p>
+                <ul class="finish-spec-list">
+                  <li><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Entretien simple avec une éponge douce dans les zones de passage</span></li>
+                  <li><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Reflet soyeux très discret sous éclairage naturel</span></li>
+                </ul>
+              </div>
+
+              <div id="panel-satin" class="finish-panel" role="tabpanel" aria-labelledby="tab-satin" hidden>
+                <h4>Recommandé pour cuisines, salles de bains et boiseries</h4>
+                <p style="margin-top: 6px; font-size: 15px; color: var(--ink-muted);">Un film tendu, lessivable et résistant aux projections, adapté aux pièces humides, portes et encadrements.</p>
+                <ul class="finish-spec-list">
+                  <li><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Haute résistance au lessivage et aux frottements répétés</span></li>
+                  <li><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Finition nette sur plinthes, chambranles et menuiseries</span></li>
+                </ul>
+              </div>
+
+              <div id="panel-deco" class="finish-panel" role="tabpanel" aria-labelledby="tab-deco" hidden>
+                <h4>Enduits décoratifs et nuances sur mesure</h4>
+                <p style="margin-top: 6px; font-size: 15px; color: var(--ink-muted);">Pour donner du relief à un mur d’entrée ou une tête de lit tout en conservant une ambiance sobre et durable.</p>
+                <ul class="finish-spec-list">
+                  <li><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Préparation renforcée du support avant pose de la matière</span></li>
+                  <li><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Échantillons présentés sur place selon l’exposition de la pièce</span></li>
+                </ul>
+              </div>
+
+              <figure class="photo-frame" style="border-radius: 8px;">
+                <img class="od-media od-media-cover" style="--od-ratio: 3 / 2;" src="assets/stock/paint-swatches.jpg" width="1200" height="797" alt="Nuancier de peintures et teintes pour le choix des finitions intérieures">
+                <figcaption class="photo-tag">Illustration · Choix des teintes</figcaption>
+              </figure>
+
+              <p class="eco-note">Les caractéristiques précises (teneur en COV, labels environnementaux et fiches techniques fabricants) sont transmises avec les références retenues pour votre chantier.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Plâtrerie & Sols -->
+    <section id="platrerie-sols" class="section section-ice">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Travaux complémentaires</span>
+          <h2>Plâtrerie, placo et revêtements de sols.</h2>
+          <p>En complément de la peinture, nous assurons la reprise des cloisons et la pose des sols pour livrer des pièces prêtes à vivre, sans multiplier les intervenants.</p>
+        </div>
+
+        <div class="trades-grid">
+          <article class="trade-card">
+            <figure class="photo-frame">
+              <img class="od-media od-media-cover" style="--od-ratio: 3 / 2;" src="assets/stock/plaster-craft.jpg" width="1200" height="800" alt="Pose et préparation de plaques de plâtre en rénovation intérieure">
+              <figcaption class="photo-tag">Illustration · Plâtrerie &amp; placo</figcaption>
+            </figure>
+            <div class="trade-body">
+              <span class="kicker">Plâtrerie &amp; cloisons</span>
+              <h3>Placo, doublages et bandes à joints</h3>
+              <p style="color: var(--ink-muted);">Création ou reprise de cloisons, faux plafonds, habillages et finition soignée des joints avant mise en peinture.</p>
+              <ul class="trade-list">
+                <li><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Cloisons sèches, doublages et reprise d’angles</span></li>
+                <li><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Traitement des joints et ponçage sous aspiration</span></li>
+                <li><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Rebouchage après passage électricien ou plombier</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="trade-card">
+            <figure class="photo-frame">
+              <img class="od-media od-media-cover" style="--od-ratio: 3 / 2;" src="assets/stock/floor-parquet.jpg" width="1200" height="801" alt="Parquet bois clair posé avec plinthes blanches assorties">
+              <figcaption class="photo-tag">Illustration · Revêtements de sols</figcaption>
+            </figure>
+            <div class="trade-body">
+              <span class="kicker">Revêtements de sols</span>
+              <h3>Parquet flottant, PVC et finitions plinthes</h3>
+              <p style="color: var(--ink-muted);">Préparation du sol, pose propre et finitions autour des seuils et plinthes pour une continuité parfaite avec vos murs peints.</p>
+              <ul class="trade-list">
+                <li><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Pose de parquet stratifié, contrecollé ou lames PVC</span></li>
+                <li><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Pose et raccord soigné des plinthes et barres de seuil</span></li>
+                <li><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Enchaînement coordonné juste après la peinture</span></li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Single-Interlocutor Case Study + Interactive Before / After -->
+    <section id="projet-complet" class="section section-white">
+      <div class="container turnkey-grid">
+        <div>
+          <span class="kicker">Cas concret · Un seul interlocuteur</span>
+          <h2 style="margin-top: 12px;">Refaire une pièce de A à Z sans coordonner trois artisans.</h2>
+          <p style="margin-top: 14px; color: var(--ink-muted); font-size: 17px;">Vous achetez un appartement ou rénovez une chambre ou un séjour ? Nous prenons en charge le placo, la peinture et le sol dans un planning unique, clair et tenu.</p>
+
+          <div class="steps-stack">
+            <div class="step-row">
+              <div class="step-badge">01</div>
+              <div>
+                <h3>Placo &amp; préparation des murs</h3>
+                <p>Reprise des cloisons, lissage complet et ponçage avec aspiration pour des surfaces planes et nettes.</p>
+              </div>
+            </div>
+            <div class="step-row">
+              <div class="step-badge">02</div>
+              <div>
+                <h3>Peinture plafonds, murs &amp; boiseries</h3>
+                <p>Sous-couche adaptée puis deux couches de finition choisies selon l’usage et la luminosité de la pièce.</p>
+              </div>
+            </div>
+            <div class="step-row">
+              <div class="step-badge">03</div>
+              <div>
+                <h3>Revêtement de sol &amp; plinthes</h3>
+                <p>Pose du sol, des plinthes et nettoyage de fin de chantier : la pièce est prête à être meublée.</p>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top: 24px;">
+            <a href="#devis" class="btn btn-primary">Estimer ma rénovation de pièce</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="ba-slider" data-ba-slider>
+            <div class="ba-layer">
+              <img src="assets/stock/hero-modern.jpg" width="1400" height="788" alt="Pièce rénovée aux murs peints et finitions terminées (visuel d'illustration)">
+            </div>
+            <div class="ba-layer ba-before">
+              <img src="assets/stock/room-before.jpg" width="1200" height="800" alt="Pièce en cours de préparation avant rénovation (visuel d'illustration)">
+            </div>
+            <span class="ba-badge ba-badge-before">Avant</span>
+            <span class="ba-badge ba-badge-after">Après</span>
+            <input type="range" class="ba-range" min="5" max="95" value="48" aria-label="Comparer la pièce avant et après rénovation">
+            <div class="ba-divider" aria-hidden="true">
+              <div class="ba-handle">
+                <svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+                <svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="ba-caption">
+            <span>Glissez le curseur ou utilisez les flèches du clavier</span>
+            <span>Visuels d’illustration · Vos vraies photos de chantier Mercier seront intégrées ici</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Zone & Audiences -->
+    <section id="zone" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Ancrage local · Haute-Savoie &amp; Ain</span>
+          <h2>Nous intervenons autour de Saint-Julien-en-Genevois et dans le Pays de Gex.</h2>
+          <p>Basés à Saint-Julien-en-Genevois, nous nous déplaçons rapidement pour évaluer votre chantier sur place et planifier les travaux.</p>
+        </div>
+
+        <div class="zone-grid">
+          <div class="communes-card">
+            <h3>Communes desservies en priorité</h3>
+            <p style="color: var(--ink-muted);">Déplacements quotidiens dans le secteur genevois français, avec ouverture vers le Pays de Gex pour vos projets de rénovation.</p>
+            <div class="communes-chips" aria-label="Communes d'intervention">
+              <span class="commune-tag is-primary">Saint-Julien-en-Genevois</span>
+              <span class="commune-tag">Viry</span>
+              <span class="commune-tag">Valleiry</span>
+              <span class="commune-tag">Archamps</span>
+              <span class="commune-tag">Neydens</span>
+              <span class="commune-tag is-dev">Pays de Gex (secteur en développement)</span>
+            </div>
+            <p style="font-size: 14px; color: var(--ink-muted);">Un chantier dans une commune voisine ? Appelez-nous au <a href="tel:+33652883363" style="font-weight: 700; color: var(--accent); text-decoration: underline;">06 52 88 33 63</a> pour vérifier nos disponibilités.</p>
+          </div>
+
+          <div class="audience-card">
+            <h3>Pour qui nous travaillons</h3>
+            <div class="audience-item">
+              <strong>Particuliers (notre priorité)</strong>
+              <p>Rafraîchissement avant emménagement, rénovation de séjour ou chambres, reprise après dégâts ou achat immobilier.</p>
+            </div>
+            <div class="audience-item">
+              <strong>Bailleurs, agences &amp; régies</strong>
+              <p>Remise en état entre deux locataires, délais clairs et devis rapides pour sécuriser la relocation.</p>
+            </div>
+            <div class="audience-item">
+              <strong>Entreprises &amp; locaux professionnels</strong>
+              <p>Peinture de bureaux, salles d’attente ou commerces avec organisation adaptée à votre activité.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section section-white">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Questions fréquentes</span>
+          <h2>Tout savoir avant de lancer vos travaux.</h2>
+        </div>
+
+        <div class="faq-list" data-faq>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-1">
+              <span>Sous quel délai puis-je recevoir un devis ?</span>
+              <svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div id="faq-1" class="faq-answer">
+              <p>Nous vous répondons sous 48 h. Lorsque le projet est suffisamment détaillé (pièces concernées, surface approximative, photos éventuelles), nous pouvons établir le devis dans ce délai. Sinon, nous convenons d’une visite sur place.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-2">
+              <span>Comment protégez-vous mon logement et limitez-vous la poussière ?</span>
+              <svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div id="faq-2" class="faq-answer" hidden>
+              <p>Nous protégeons soigneusement les sols, meubles et menuiseries avant toute intervention, et nous utilisons du matériel professionnel avec aspiration pour limiter fortement la poussière lors du ponçage des enduits et du placo.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-3">
+              <span>Pouvez-vous gérer à la fois le placo, la peinture et le sol d’une même pièce ?</span>
+              <svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div id="faq-3" class="faq-answer" hidden>
+              <p>Oui. Nous réalisons la reprise ou la pose de placo, la préparation et la peinture des murs et plafonds, puis la pose du revêtement de sol et des plinthes avec un seul interlocuteur du début à la fin.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-4">
+              <span>Comment se choisissent les peintures et les finitions ?</span>
+              <svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div id="faq-4" class="faq-answer" hidden>
+              <p>Nous sélectionnons ensemble l’aspect (mat, velours, satin ou enduit décoratif) et les produits professionnels adaptés à chaque pièce. Les fiches produits et références précises sont confirmées selon le chantier retenu.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Quote Form -->
+    <section id="devis" class="section">
+      <div class="container quote-layout">
+        <aside class="contact-panel">
+          <div>
+            <span class="sun-pill">Contact direct</span>
+            <h2 style="margin-top: 16px;">Parlons de votre chantier.</h2>
+            <p style="margin-top: 12px; color: rgba(255, 250, 241, 0.85);">Le plus rapide reste un appel direct : nous échangeons sur vos pièces, vos délais et fixons si besoin une visite.</p>
+          </div>
+
+          <div class="contact-phone-box">
+            <span style="font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: rgba(255,250,241,0.75);">Téléphone direct</span>
+            <a href="tel:+33652883363" class="contact-phone-num od-nowrap">06 52 88 33 63</a>
+            <a href="tel:+33652883363" class="btn btn-sun" style="margin-top: 6px;">Appeler maintenant</a>
+          </div>
+
+          <div style="font-size: 14px; color: rgba(255, 250, 241, 0.82); display: grid; gap: 6px;">
+            <strong>Promesse de réponse</strong>
+            <p>Nous vous répondons sous 48 h. Lorsque le projet est suffisamment détaillé, nous pouvons établir le devis dans ce délai.</p>
+          </div>
+        </aside>
+
+        <div class="quote-card">
+          <h3 style="margin-bottom: 6px;">Demander un devis</h3>
+          <p style="color: var(--ink-muted); font-size: 15px; margin-bottom: 24px;">Les champs marqués « facultatif » nous aident à affiner l’estimation plus vite.</p>
+
+          <form class="quote-form" data-quote-form novalidate>
+            <div class="form-error-summary" data-error-summary tabindex="-1" hidden>
+              <strong>Merci de corriger les points suivants :</strong>
+              <ul data-error-list></ul>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-field" data-field="nom">
+                <label class="form-label" for="p1-nom">Nom et prénom</label>
+                <input class="form-input" id="p1-nom" name="nom" type="text" autocomplete="name" required>
+                <p class="field-error" data-error-for="nom" hidden></p>
+              </div>
+              <div class="form-field" data-field="telephone">
+                <label class="form-label" for="p1-tel">Téléphone</label>
+                <input class="form-input" id="p1-tel" name="telephone" type="tel" autocomplete="tel" required>
+                <p class="field-error" data-error-for="telephone" hidden></p>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-field" data-field="email">
+                <label class="form-label" for="p1-email">E-mail <span class="form-optional">Facultatif</span></label>
+                <input class="form-input" id="p1-email" name="email" type="email" autocomplete="email">
+                <p class="field-error" data-error-for="email" hidden></p>
+              </div>
+              <div class="form-field" data-field="commune">
+                <label class="form-label" for="p1-commune">Commune du chantier</label>
+                <input class="form-input" id="p1-commune" name="commune" type="text" placeholder="Ex. Saint-Julien-en-Genevois, Viry…" required>
+                <p class="field-error" data-error-for="commune" hidden></p>
+              </div>
+            </div>
+
+            <fieldset class="form-field" data-field="prestations" style="border: 0; padding: 0; margin: 0;">
+              <legend class="form-label" style="margin-bottom: 8px;">Prestations souhaitées</legend>
+              <div class="service-checks">
+                <label class="service-check"><input type="checkbox" id="p1-srv-peinture" name="prestations" value="Peinture intérieure / extérieure"><span>Peinture intérieure / extérieure</span></label>
+                <label class="service-check"><input type="checkbox" name="prestations" value="Préparation, lissage & enduits"><span>Préparation, lissage &amp; enduits</span></label>
+                <label class="service-check"><input type="checkbox" name="prestations" value="Plâtrerie & placo"><span>Plâtrerie &amp; placo</span></label>
+                <label class="service-check"><input type="checkbox" name="prestations" value="Revêtements de sols"><span>Revêtements de sols</span></label>
+              </div>
+              <p class="field-error" data-error-for="prestations" hidden></p>
+            </fieldset>
+
+            <div class="form-grid-2">
+              <div class="form-field">
+                <label class="form-label" for="p1-surface">Surface approximative <span class="form-optional">Facultatif</span></label>
+                <input class="form-input" id="p1-surface" name="surface" type="text" placeholder="Ex. séjour 35 m² ou appartement T3">
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="p1-periode">Période souhaitée <span class="form-optional">Facultatif</span></label>
+                <select class="form-select" id="p1-periode" name="periode">
+                  <option value="">À convenir ensemble</option>
+                  <option value="Dès que possible">Dès que possible</option>
+                  <option value="Dans les 1 à 2 mois">Dans les 1 à 2 mois</option>
+                  <option value="Avant un emménagement prévu">Avant un emménagement prévu</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-field" data-field="description">
+              <label class="form-label" for="p1-desc">Description de votre projet</label>
+              <textarea class="form-textarea" id="p1-desc" name="description" required placeholder="Pièces à refaire, état actuel des murs, logement vide ou habité…"></textarea>
+              <p class="field-error" data-error-for="description" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="p1-photos">Photos du chantier <span class="form-optional">Facultatif · jusqu’à 5 fichiers</span></label>
+              <div class="file-drop">
+                <input id="p1-photos" type="file" accept="image/*" multiple>
+                <ul class="file-list" data-file-list></ul>
+              </div>
+            </div>
+
+            <div>
+              <button type="button" class="btn btn-primary" data-submit-btn style="width: 100%;">Envoyer ma demande de devis</button>
+            </div>
+          </form>
+
+          <div class="form-success" data-quote-success tabindex="-1" hidden>
+            <h3>Demande enregistrée (aperçu simulé)</h3>
+            <p>Merci. Nous vous répondons sous 48 h. Lorsque le projet est suffisamment détaillé, nous pouvons établir le devis dans ce délai.</p>
+            <div class="form-success-meta" data-quote-summary></div>
+            <div>
+              <button type="button" class="btn btn-outline" data-quote-reset>Nouvelle demande</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-name" style="color: #FFFFFF;">Mercier Peinture et Rénovation</div>
+          <p style="margin-top: 12px; font-size: 14px;">Peinture intérieure et extérieure, préparation des supports, plâtrerie et sols à Saint-Julien-en-Genevois, Viry, Valleiry, Archamps, Neydens et Pays de Gex.</p>
+        </div>
+        <div>
+          <div class="footer-title">Navigation</div>
+          <ul class="footer-links">
+            <li><a href="#peinture">Peinture &amp; finitions</a></li>
+            <li><a href="#platrerie-sols">Plâtrerie &amp; sols</a></li>
+            <li><a href="#projet-complet">Pièce clé en main</a></li>
+            <li><a href="#zone">Zone d’intervention</a></li>
+            <li><a href="#devis">Demander un devis</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Contact</div>
+          <ul class="footer-links">
+            <li><a href="tel:+33652883363" style="font-weight: 700; color: #FFFFFF;">06 52 88 33 63</a></li>
+            <li>Saint-Julien-en-Genevois (74160)</li>
+            <li>E-mail &amp; mentions légales : à confirmer</li>
+            <li>Logo définitif &amp; photos chantier : à intégrer</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© Mercier Peinture et Rénovation — Maquette Palette 1 (Atelier Contemporain)</span>
+        <a class="footer-portal-link" href="index.html">← Revenir au comparatif des 5 palettes</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Conversion Bar -->
+  <div class="mobile-sticky-bar" role="region" aria-label="Actions rapides">
+    <a href="tel:+33652883363" class="mobile-sticky-call">
+      <svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span>06 52 88 33 63</span>
+    </a>
+    <a href="#devis" class="mobile-sticky-quote">Demander un devis</a>
+  </div>
+
+  <script src="site-core.js" defer></script>
+</body>
+</html>
