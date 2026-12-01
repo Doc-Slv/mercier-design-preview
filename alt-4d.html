@@ -755,6 +755,25 @@
       .alt .proof-grid { grid-template-columns: 1fr; }
     }
 
+    /* Aplats de palette : le premier écran montre les trois tons de la declinaison */
+    .alt .alt-hero-copy { background: var(--surface-alt); border: 1px solid var(--border); border-radius: var(--radius-card); padding: clamp(24px, 3vw, 40px); }
+    .alt .alt-hero-media { background: var(--surface-dark); border-radius: var(--radius-card); padding: clamp(12px, 1.4vw, 20px); }
+    .alt .alt-hero-media img { border: 0; border-radius: calc(var(--radius-card) - 6px); }
+    .alt .alt-hero-media .photo-tag { color: var(--on-ink); opacity: .82; }
+
+    /* Bandeau de palette : signature couleur de la declinaison */
+    .alt .alt-palette-stripe { grid-column: 1 / -1; display: grid; grid-template-columns: 2fr 1.4fr 1fr 1fr .6fr; height: 12px; margin-top: clamp(18px, 2.4vw, 34px); border: 1px solid var(--border); border-radius: 999px; overflow: hidden; }
+    .alt .alt-palette-stripe span { display: block; }
+
+    /* Bandeau de preuves en aplat sombre : le ton profond de la palette */
+    .alt .proof-band { background: var(--surface-dark); border-top: 0; }
+    .alt .proof-grid { border-top: 1px solid rgba(255, 255, 255, .18); }
+    .alt .proof-cell { border-left: 1px solid rgba(255, 255, 255, .18); }
+    .alt .proof-cell:first-child { padding-left: 0; border-left: 0; }
+    .alt .proof-cell strong { color: var(--on-ink); }
+    .alt .proof-cell span { color: var(--on-ink); opacity: .82; }
+    .alt .proof-cell::before { color: var(--on-ink); opacity: .7; }
+
     /* 4D — Stratification : couches empilées, sections numérotées */
     .alt-d .alt-hero-copy { grid-column: 1 / span 5; }
     .alt-d .alt-stack { grid-column: 7 / span 6; display: grid; gap: 14px; }
@@ -845,6 +864,8 @@
           <figure class="alt-hero-media"><img class="od-media od-media-cover" style="--od-ratio: 3 / 2;" src="assets/stock/painter-craft.jpg" width="1200" height="800" alt="Main d’artisan appliquant la peinture au rouleau"><figcaption class="photo-tag">Illustration · Application</figcaption></figure>
           <figure class="alt-hero-media"><img class="od-media od-media-cover" style="--od-ratio: 3 / 2;" src="assets/stock/paint-swatches.jpg" width="1200" height="797" alt="Échantillons de teintes et de finitions"><figcaption class="photo-tag">Illustration · Finitions</figcaption></figure>
         </div>
+        <div class="alt-palette-stripe" aria-hidden="true"><span style="background: #FFFFFF;"></span><span style="background: #EEF2F3;"></span><span style="background: #3F494D;"></span><span style="background: #252C2F;"></span><span style="background: #B1141E;"></span></div>
+
       </div>
     </section>
 

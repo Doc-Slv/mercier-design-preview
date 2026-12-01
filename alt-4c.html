@@ -755,6 +755,25 @@
       .alt .proof-grid { grid-template-columns: 1fr; }
     }
 
+    /* Aplats de palette : le premier écran montre les trois tons de la declinaison */
+    .alt .alt-hero-copy { background: var(--surface-alt); border: 1px solid var(--border); border-radius: var(--radius-card); padding: clamp(24px, 3vw, 40px); }
+    .alt .alt-hero-media { background: var(--surface-dark); border-radius: var(--radius-card); padding: clamp(12px, 1.4vw, 20px); }
+    .alt .alt-hero-media img { border: 0; border-radius: calc(var(--radius-card) - 6px); }
+    .alt .alt-hero-media .photo-tag { color: var(--on-ink); opacity: .82; }
+
+    /* Bandeau de palette : signature couleur de la declinaison */
+    .alt .alt-palette-stripe { grid-column: 1 / -1; display: grid; grid-template-columns: 2fr 1.4fr 1fr 1fr .6fr; height: 12px; margin-top: clamp(18px, 2.4vw, 34px); border: 1px solid var(--border); border-radius: 999px; overflow: hidden; }
+    .alt .alt-palette-stripe span { display: block; }
+
+    /* Bandeau de preuves en aplat sombre : le ton profond de la palette */
+    .alt .proof-band { background: var(--surface-dark); border-top: 0; }
+    .alt .proof-grid { border-top: 1px solid rgba(255, 255, 255, .18); }
+    .alt .proof-cell { border-left: 1px solid rgba(255, 255, 255, .18); }
+    .alt .proof-cell:first-child { padding-left: 0; border-left: 0; }
+    .alt .proof-cell strong { color: var(--on-ink); }
+    .alt .proof-cell span { color: var(--on-ink); opacity: .82; }
+    .alt .proof-cell::before { color: var(--on-ink); opacity: .7; }
+
     /* 4C — Ruban : ruban d'images décalé, titres en colonne de droite */
     .alt-c .alt-hero-copy { grid-column: 1 / span 6; align-self: center; }
     .alt-c .alt-ribbon { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(14px, 1.6vw, 24px); align-items: end; margin-top: clamp(18px, 2.4vw, 34px); }
@@ -835,6 +854,8 @@
           <figure class="alt-hero-media"><img class="od-media od-media-cover" style="--od-ratio: 4 / 5;" src="assets/matiere.jpg" width="1200" height="1800" alt="Texture d’enduit mural clair et finition douce"><figcaption class="photo-tag">Illustration · Matières</figcaption></figure>
           <figure class="alt-hero-media"><img class="od-media od-media-cover" style="--od-ratio: 3 / 2;" src="assets/piece.jpg" width="1600" height="1067" alt="Pièce lumineuse fraîchement peinte et harmonieuse"><figcaption class="photo-tag">Visuel d’illustration · Rénovation intérieure</figcaption></figure>
         </div>
+        <div class="alt-palette-stripe" aria-hidden="true"><span style="background: #FAFAFA;"></span><span style="background: #ECEAE6;"></span><span style="background: #474543;"></span><span style="background: #2E2C2B;"></span><span style="background: #B1141E;"></span></div>
+
       </div>
     </section>
 
