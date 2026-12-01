@@ -696,97 +696,6 @@
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
     }
 
-    /* Archive of 5 Initial Palettes */
-    .archive-section {
-      padding: clamp(52px, 6.5vw, 80px) 0;
-    }
-
-    .archive-grid {
-      margin-top: 24px;
-      display: grid;
-      grid-template-columns: repeat(5, minmax(0, 1fr));
-      gap: 16px;
-    }
-
-    .archive-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .archive-card.is-chosen {
-      border-color: var(--accent);
-    }
-
-    .archive-card.is-active {
-      border-color: var(--accent);
-      box-shadow: 0 0 0 2px rgba(177, 20, 30, 0.16);
-    }
-
-    .archive-swatches {
-      display: flex;
-      height: 10px;
-    }
-
-    .archive-swatches span {
-      flex: 1 1 0;
-    }
-
-    .archive-body {
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      flex: 1 1 auto;
-    }
-
-    .archive-label {
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--accent);
-    }
-
-    .archive-title {
-      font-family: var(--font-display);
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--ink);
-    }
-
-    .archive-desc {
-      font-size: 13px;
-      color: var(--ink-muted);
-      line-height: 1.45;
-    }
-
-    .archive-actions {
-      margin-top: auto;
-      padding-top: 8px;
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .archive-link {
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--ink);
-      padding: 6px 10px;
-      border-radius: 6px;
-      border: 1px solid var(--border-strong);
-      background: var(--bg);
-    }
-
-    .archive-link:hover {
-      border-color: var(--ink);
-      background: var(--surface-alt);
-    }
-
     /* Brief Section */
     .brief-section {
       padding: 0 0 clamp(56px, 7vw, 88px);
@@ -838,9 +747,6 @@
       .palette-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
-      .archive-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
       .brief-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
@@ -851,7 +757,6 @@
         grid-template-columns: 1fr;
       }
       .palette-grid,
-      .archive-grid,
       .brief-grid {
         grid-template-columns: 1fr;
       }
@@ -886,7 +791,6 @@
       <nav class="portal-nav" aria-label="Navigation du portail">
         <a href="#variantes-p4" class="nav-pill">Déclinaisons P4</a>
         <a href="#apercu-live" class="nav-pill">Comparateur live</a>
-        <a href="#pistes-initiales" class="nav-pill">5 pistes initiales</a>
         <a href="logos.html" class="nav-pill is-accent">Voir les logos ↗</a>
       </nav>
     </div>
@@ -1246,108 +1150,6 @@
           </div>
           <div class="iframe-stage" data-iframe-stage>
             <iframe class="preview-iframe" src="palette-4a.html" title="Aperçu interactif de la déclinaison sélectionnée" data-preview-frame></iframe>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Archive of the 5 initial directions -->
-    <section id="pistes-initiales" class="archive-section">
-      <div class="container">
-        <span class="eyebrow">Archive du dossier</span>
-        <h2>Accès aux 5 pistes initiales.</h2>
-
-        <div class="archive-grid">
-          <div class="archive-card" data-card="palette-1.html">
-            <div class="archive-swatches" aria-hidden="true">
-              <span style="background: #FFFAF1;"></span>
-              <span style="background: #DCEEFF;"></span>
-              <span style="background: #2457D6;"></span>
-              <span style="background: #FFD35A;"></span>
-              <span style="background: #B1141E;"></span>
-            </div>
-            <div class="archive-body">
-              <span class="archive-label">Palette 1</span>
-              <span class="archive-title">Atelier Contemporain</span>
-              <span class="archive-desc">Bleu franc, jaune chantier &amp; rouge.</span>
-              <div class="archive-actions">
-                <a href="palette-1.html" class="archive-link">Ouvrir ↗</a>
-                <button type="button" class="archive-link" data-load-preview="palette-1.html" data-preview-label="Palette 1 — Atelier Contemporain">Aperçu</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="archive-card" data-card="palette-2.html">
-            <div class="archive-swatches" aria-hidden="true">
-              <span style="background: #FFFCF7;"></span>
-              <span style="background: #F8E8CF;"></span>
-              <span style="background: #F28C72;"></span>
-              <span style="background: #C7DFE3;"></span>
-              <span style="background: #B1141E;"></span>
-            </div>
-            <div class="archive-body">
-              <span class="archive-label">Palette 2</span>
-              <span class="archive-title">Maison &amp; Nuancier</span>
-              <span class="archive-desc">Corail doux, sable et eau minérale.</span>
-              <div class="archive-actions">
-                <a href="palette-2.html" class="archive-link">Ouvrir ↗</a>
-                <button type="button" class="archive-link" data-load-preview="palette-2.html" data-preview-label="Palette 2 — Maison & Nuancier">Aperçu</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="archive-card" data-card="palette-3.html">
-            <div class="archive-swatches" aria-hidden="true">
-              <span style="background: #F9F5EB;"></span>
-              <span style="background: #E4DCCF;"></span>
-              <span style="background: #292D31;"></span>
-              <span style="background: #B1141E;"></span>
-            </div>
-            <div class="archive-body">
-              <span class="archive-label">Palette 3</span>
-              <span class="archive-title">Signature Architecturale</span>
-              <span class="archive-desc">Ivoire, pierre chaude &amp; anthracite.</span>
-              <div class="archive-actions">
-                <a href="palette-3.html" class="archive-link">Ouvrir ↗</a>
-                <button type="button" class="archive-link" data-load-preview="palette-3.html" data-preview-label="Palette 3 — Signature Architecturale">Aperçu</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="archive-card is-chosen" data-card="palette-4.html">
-            <div class="archive-swatches" aria-hidden="true">
-              <span style="background: #FDFAF6;"></span>
-              <span style="background: #F2E9DC;"></span>
-              <span style="background: #595553;"></span>
-              <span style="background: #B1141E;"></span>
-            </div>
-            <div class="archive-body">
-              <span class="archive-label">Palette 4 · Retenue</span>
-              <span class="archive-title">Matière &amp; Clarté</span>
-              <span class="archive-desc">Base des 4 déclinaisons ci-dessus.</span>
-              <div class="archive-actions">
-                <a href="palette-4.html" class="archive-link">Ouvrir ↗</a>
-                <button type="button" class="archive-link" data-load-preview="palette-4.html" data-preview-label="Palette 4 Originale — Lin & Taupe">Aperçu</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="archive-card" data-card="palette-5.html">
-            <div class="archive-swatches" aria-hidden="true">
-              <span style="background: #FCFAF5;"></span>
-              <span style="background: #CCDDE0;"></span>
-              <span style="background: #424A4C;"></span>
-              <span style="background: #B1141E;"></span>
-            </div>
-            <div class="archive-body">
-              <span class="archive-label">Palette 5</span>
-              <span class="archive-title">Précision Alpine</span>
-              <span class="archive-desc">Gris-bleu minéral &amp; grille suisse.</span>
-              <div class="archive-actions">
-                <a href="palette-5.html" class="archive-link">Ouvrir ↗</a>
-                <button type="button" class="archive-link" data-load-preview="palette-5.html" data-preview-label="Palette 5 — Précision Alpine">Aperçu</button>
-              </div>
-            </div>
           </div>
         </div>
       </div>

@@ -1,29 +1,5 @@
 [
   {
-    "id": "hero-modern",
-    "query": "minimalist architectural living room white walls natural light",
-    "status": "ok",
-    "provider": "pexels",
-    "path": "assets/stock/hero-modern.jpg",
-    "alt": "Spacious minimalist living room with neutral decor and natural light.",
-    "author": "Peter  Vang",
-    "authorUrl": "https://www.pexels.com/@peter-vang-2157328093",
-    "sourceUrl": "https://www.pexels.com/photo/modern-minimalist-living-room-interior-with-neutral-tones-35419464/",
-    "license": "Pexels License (https://www.pexels.com/license/)"
-  },
-  {
-    "id": "hero-warm",
-    "query": "bright european living room parquet floor moldings interior design",
-    "status": "ok",
-    "provider": "pexels",
-    "path": "assets/stock/hero-warm.jpg",
-    "alt": "Bright and spacious empty room with wooden flooring, modern design, ideal for interior design inspiration.",
-    "author": "Max Vakhtbovych",
-    "authorUrl": "https://www.pexels.com/@artbovich",
-    "sourceUrl": "https://www.pexels.com/photo/brown-wooden-table-near-white-wall-8146214/",
-    "license": "Pexels License (https://www.pexels.com/license/)"
-  },
-  {
     "id": "painter-craft",
     "query": "house painter painting interior wall roller clean",
     "status": "ok",
@@ -33,18 +9,6 @@
     "author": "Polina Tankilevitch",
     "authorUrl": "https://www.pexels.com/@polina-tankilevitch",
     "sourceUrl": "https://www.pexels.com/photo/a-person-painting-a-wall-5583116/",
-    "license": "Pexels License (https://www.pexels.com/license/)"
-  },
-  {
-    "id": "hero-alpine",
-    "query": "modern bright living room clean walls wood furniture daylight",
-    "status": "ok",
-    "provider": "pexels",
-    "path": "assets/stock/hero-alpine.jpg",
-    "alt": "Interior of modern apartment with living room with comfy sofa and wooden furniture near kitchen zone with counter and white cabinets",
-    "author": "Max Vakhtbovych",
-    "authorUrl": "https://www.pexels.com/@artbovich",
-    "sourceUrl": "https://www.pexels.com/photo/stylish-interior-of-modern-apartment-with-living-room-and-kitchen-zone-6636314/",
     "license": "Pexels License (https://www.pexels.com/license/)"
   },
   {
