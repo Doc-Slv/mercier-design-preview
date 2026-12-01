@@ -689,6 +689,22 @@
         grid-template-columns: 1fr;
       }
     }
+
+    /* Bloc : mêmes palettes, autre composition */
+    .alt-block { padding: clamp(48px, 6vw, 84px) 0; background: var(--surface-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .alt-block-lead { margin: 16px 0 0; max-width: 64ch; font-size: 16px; line-height: 1.6; color: var(--ink-muted); }
+    .alt-gallery { margin-top: 30px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .alt-card { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-card); overflow: hidden; }
+    .alt-card-preview { height: 374px; overflow: hidden; background: var(--surface); border-bottom: 1px solid var(--border); }
+    .alt-card-preview iframe { display: block; width: 1280px; height: 800px; border: 0; transform: scale(.467); transform-origin: top left; }
+    .alt-card-body { display: grid; gap: 12px; padding: 22px; }
+    .alt-card-body h3 { margin: 0; font-size: 1.35rem; }
+    .alt-card-body p { margin: 0; font-size: 14.5px; line-height: 1.55; color: var(--ink-muted); }
+    @media (max-width: 900px) {
+      .alt-gallery { grid-template-columns: 1fr; }
+      .alt-card-preview { height: 420px; }
+      .alt-card-preview iframe { width: 100%; height: 100%; transform: none; }
+    }
   </style>
 </head>
 <body>
@@ -705,6 +721,7 @@
       <nav class="portal-nav" aria-label="Navigation du portail">
         <a href="#variantes-p4" class="nav-pill">Déclinaisons P4</a>
         <a href="#apercu-live" class="nav-pill">Comparateur live</a>
+        <a href="#variantes-composition" class="nav-pill">Alternatives</a>
       </nav>
     </div>
   </header>
@@ -1048,6 +1065,98 @@
           <div class="iframe-stage" data-iframe-stage>
             <iframe class="preview-iframe" src="palette-4a.html" title="Aperçu interactif de la déclinaison sélectionnée" data-preview-frame></iframe>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Memes palettes, autre composition -->
+    <section id="variantes-composition" class="alt-block">
+      <div class="container">
+        <span class="eyebrow">Mêmes palettes · autre composition</span>
+        <h2>Quatre déclinaisons recomposées, sans toucher aux couleurs.</h2>
+        <p class="alt-block-lead">Les palettes 4A, 4B, 4C et 4D sont reprises à l’identique : mêmes teintes, mêmes polices, mêmes contenus et mêmes interactions. Seule la composition change — premier écran pleine page, sections en damier asymétrique, repères de confiance en fiches numérotées. Les cinq maquettes d’origine restent inchangées.</p>
+
+        <div class="alt-gallery">
+          <article class="alt-card">
+            <div class="alt-card-preview">
+              <iframe src="alt-4a.html" title="Aperçu live — 4A — Blanc Pur &amp; Taupe, composition Trait d’union" loading="lazy" scrolling="no"></iframe>
+            </div>
+            <div class="alt-card-body">
+              <span class="card-subtitle">4A — Blanc Pur &amp; Taupe</span>
+              <h3>Trait d’union</h3>
+              <p>Colonne de titre à gauche, filet vertical entre les deux blocs, sections en damier sur sept colonnes.</p>
+              <div class="card-swatch-strip" aria-hidden="true">
+                <span style="background: #FFFFFF;"></span>
+                <span style="background: #F4F3F1;"></span>
+                <span style="background: #595553;"></span>
+                <span style="background: #3D3937;"></span>
+                <span style="background: #B1141E;"></span>
+              </div>
+              <div class="card-actions">
+                <a href="alt-4a.html" class="btn btn-dark">Ouvrir la maquette ↗</a>
+              </div>
+            </div>
+          </article>
+          <article class="alt-card">
+            <div class="alt-card-preview">
+              <iframe src="alt-4b.html" title="Aperçu live — 4B — Blanc Pur &amp; Gris Perle, composition Grand angle" loading="lazy" scrolling="no"></iframe>
+            </div>
+            <div class="alt-card-body">
+              <span class="card-subtitle">4B — Blanc Pur &amp; Gris Perle</span>
+              <h3>Grand angle</h3>
+              <p>Sections en pleine largeur, image panoramique sous le titre, typographie plus monumentale.</p>
+              <div class="card-swatch-strip" aria-hidden="true">
+                <span style="background: #FFFFFF;"></span>
+                <span style="background: #F1F2F4;"></span>
+                <span style="background: #3B3F45;"></span>
+                <span style="background: #24272B;"></span>
+                <span style="background: #B1141E;"></span>
+              </div>
+              <div class="card-actions">
+                <a href="alt-4b.html" class="btn btn-dark">Ouvrir la maquette ↗</a>
+              </div>
+            </div>
+          </article>
+          <article class="alt-card">
+            <div class="alt-card-preview">
+              <iframe src="alt-4c.html" title="Aperçu live — 4C — Albâtre &amp; Pierre Douce, composition Ruban" loading="lazy" scrolling="no"></iframe>
+            </div>
+            <div class="alt-card-body">
+              <span class="card-subtitle">4C — Albâtre &amp; Pierre Douce</span>
+              <h3>Ruban</h3>
+              <p>Ruban d’images décalé sous le premier écran, titres calés à droite dans une grille décalée.</p>
+              <div class="card-swatch-strip" aria-hidden="true">
+                <span style="background: #FAFAFA;"></span>
+                <span style="background: #ECEAE6;"></span>
+                <span style="background: #474543;"></span>
+                <span style="background: #2E2C2B;"></span>
+                <span style="background: #B1141E;"></span>
+              </div>
+              <div class="card-actions">
+                <a href="alt-4c.html" class="btn btn-dark">Ouvrir la maquette ↗</a>
+              </div>
+            </div>
+          </article>
+          <article class="alt-card">
+            <div class="alt-card-preview">
+              <iframe src="alt-4d.html" title="Aperçu live — 4D — Blanc Pur &amp; Brume Minérale, composition Stratification" loading="lazy" scrolling="no"></iframe>
+            </div>
+            <div class="alt-card-body">
+              <span class="card-subtitle">4D — Blanc Pur &amp; Brume Minérale</span>
+              <h3>Stratification</h3>
+              <p>Images empilées en couches, sections numérotées et projet clé en main remonté juste après la peinture.</p>
+              <div class="card-swatch-strip" aria-hidden="true">
+                <span style="background: #FFFFFF;"></span>
+                <span style="background: #EEF2F3;"></span>
+                <span style="background: #3F494D;"></span>
+                <span style="background: #252C2F;"></span>
+                <span style="background: #B1141E;"></span>
+              </div>
+              <div class="card-actions">
+                <a href="alt-4d.html" class="btn btn-dark">Ouvrir la maquette ↗</a>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
