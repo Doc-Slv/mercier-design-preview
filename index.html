@@ -139,16 +139,6 @@
       background: var(--surface-alt);
     }
 
-    .nav-pill.is-accent {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #FFFFFF;
-    }
-    .nav-pill.is-accent:hover {
-      background: var(--accent-hover);
-      border-color: var(--accent-hover);
-    }
-
     /* Intro */
     .portal-hero {
       padding: clamp(40px, 5.5vw, 68px) 0 clamp(32px, 4vw, 48px);
@@ -509,46 +499,6 @@
       border-color: var(--ink);
     }
 
-    .btn-white {
-      background: #FFFFFF;
-      color: #1B1E23;
-    }
-    .btn-white:hover {
-      background: #F1F2F4;
-    }
-
-    /* Logos Card */
-    .logos-card {
-      background: #1B1E23;
-      color: #FFFFFF;
-      border-radius: var(--radius-card);
-      padding: 28px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 20px;
-    }
-
-    .logos-card h3 {
-      color: #FFFFFF;
-      font-size: 1.45rem;
-    }
-
-    .logos-card p {
-      color: rgba(255, 255, 255, 0.78);
-      font-size: 14.5px;
-      line-height: 1.6;
-    }
-
-    .logos-preview-box {
-      padding: 18px 20px;
-      border-radius: 12px;
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      display: grid;
-      gap: 6px;
-    }
-
     /* Live Interactive Preview Stage */
     .stage-section {
       padding: clamp(56px, 7vw, 88px) 0;
@@ -755,7 +705,6 @@
       <nav class="portal-nav" aria-label="Navigation du portail">
         <a href="#variantes-p4" class="nav-pill">Déclinaisons P4</a>
         <a href="#apercu-live" class="nav-pill">Comparateur live</a>
-        <a href="logos.html" class="nav-pill is-accent">Voir les logos ↗</a>
       </nav>
     </div>
   </header>
@@ -781,7 +730,7 @@
       </div>
     </section>
 
-    <!-- 4 Declinations + Base P4 + Logos Card (balanced 3x2 grid) -->
+    <!-- 4 Declinations + Base P4 -->
     <section id="variantes-p4" class="cards-section">
       <div class="container">
         <div class="palette-grid">
@@ -1051,22 +1000,6 @@
             </div>
           </article>
 
-          <!-- Logos Access Card -->
-          <aside class="logos-card">
-            <div style="display: grid; gap: 12px;">
-              <span class="card-subtitle" style="color: #F28C72;">Identité visuelle</span>
-              <h3>Propositions de logo Mercier</h3>
-              <p>Toutes les déclinaisons conservent une signature typographique provisoire en attendant la validation du logo définitif. Consultez la planche dédiée pour comparer les pistes.</p>
-            </div>
-
-            <div class="logos-preview-box">
-              <span style="font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.68);">Point d’ancrage commun</span>
-              <strong style="font-family: var(--font-display); font-size: 20px; color: #FFFFFF;">#B1141E · Rouge Mercier</strong>
-              <span style="font-size: 13px; color: rgba(255,255,255,0.78);">Le logo final s’intégrera naturellement sur chacune des déclinaisons 4A à 4D.</span>
-            </div>
-
-            <a href="logos.html" class="btn btn-white" style="width: 100%;">Consulter la planche des logos ↗</a>
-          </aside>
 
         </div>
       </div>
