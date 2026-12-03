@@ -3,238 +3,309 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mercier Peinture et Rénovation — Le Gabarit</title>
-  <meta name="description" content="Peinture et plâtrerie à Saint-Julien-en-Genevois : préparation des supports, enduits, finitions, placo et sols. Devis sous 48 h.">
-  <link rel="stylesheet" href="site-core.css">
+  <title>Mercier Peinture et Rénovation — Signature</title>
+  <meta name="description" content="Peinture et plâtrerie à Saint-Julien-en-Genevois : préparation des supports, enduits, finitions, placo et sols. Un seul interlocuteur, devis sous 48 h.">
   <style>
-    @font-face { font-family: "Bricolage Grotesque"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/bricolage-grotesque-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-    @font-face { font-family: "Bricolage Grotesque"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/bricolage-grotesque-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    @font-face { font-family: "Archivo"; src: url("fonts/archivo.ttf") format("truetype"); font-weight: 100 900; font-style: normal; font-display: swap; }
+    @font-face { font-family: "Work Sans"; src: url("fonts/work-sans.ttf") format("truetype"); font-weight: 100 900; font-style: normal; font-display: swap; }
 
     :root {
-      --ground: #FFFFFF;
-      --surface: #FFFFFF;
-      --ink: #1C1917;
-      --ink-soft: #57524E;
-      --line: rgba(28, 25, 23, 0.16);
-      --line-strong: rgba(28, 25, 23, 0.34);
-      --red: #B1141E;
-      --red-deep: #8E0F17;
+      --ground: #f4f6f7;
+      --paper: #e7eef1;
+      --surface: #ffffff;
+      --ink: #1e2a33;
+      --ink-soft: #566771;
+      --line: rgba(30, 42, 51, 0.14);
+      --line-strong: rgba(30, 42, 51, 0.34);
+      --red: #b1141e;
+      --red-deep: #8e0f17;
+      --blue: #2f5568;
+      --blue-deep: #234250;
+      --display: "Archivo", system-ui, sans-serif;
       --body: "Work Sans", system-ui, -apple-system, sans-serif;
-      --display: "Familjen Grotesk", "Arial Narrow", sans-serif;
-      --wrap: 1200px;
+      --wrap: 1260px;
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
-    body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.6; }
+    body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--body); font-size: 16.5px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
     img { max-width: 100%; display: block; }
     a { color: inherit; }
-    .wrap { width: min(100% - 48px, var(--wrap)); margin-inline: auto; }
-    h1, h2, h3 { font-family: var(--display); font-weight: 700; margin: 0; line-height: 1.05; letter-spacing: -0.02em; }
-    h2 { font-size: clamp(1.9rem, 3.4vw, 2.9rem); }
-    h3 { font-size: 1.15rem; }
+    .wrap { width: min(100% - 56px, var(--wrap)); margin-inline: auto; }
+    h1, h2, h3 { font-family: var(--display); font-weight: 600; margin: 0; line-height: 0.98; letter-spacing: -0.025em; }
+    h2 { font-size: clamp(2.1rem, 4vw, 3.4rem); }
+    h3 { font-size: 1.15rem; letter-spacing: -0.01em; line-height: 1.2; }
     p { margin: 0; }
+    .mono { font-family: var(--body); font-variant-numeric: tabular-nums; }
     :focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
-    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border: 1px solid transparent; border-radius: 4px; font-weight: 600; text-decoration: none; }
-    .btn-red { background: var(--red); color: #FFFFFF; }
+    .skip { position: absolute; left: -999px; top: 0; background: var(--ink); color: #fff; padding: 12px 18px; z-index: 100; }
+    .skip:focus { left: 12px; top: 12px; }
+
+    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 22px; border: 1px solid transparent; font-family: var(--body); font-weight: 600; font-size: 14.5px; text-decoration: none; transition: background .16s ease, color .16s ease, border-color .16s ease; }
+    .btn-red { background: var(--red); color: #fff; }
     .btn-red:hover { background: var(--red-deep); }
-    .btn-ghost { border-color: var(--line-strong); color: var(--ink); background: transparent; }
-    .btn-ghost:hover { background: var(--ink); color: #FFFFFF; }
-    .btn-big { min-height: 54px; padding: 0 30px; font-size: 1.05rem; }
-    .tel-link { font-weight: 700; text-decoration: none; white-space: nowrap; }
-    .site-header { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 14px 24px; background: rgba(255,255,255,0.94); border-bottom: 1px solid var(--line); }
-    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
-    .brand-mark { width: 10px; height: 34px; background: var(--red); }
-    .brand-text { display: grid; }
-    .brand-text strong { font-family: var(--display); font-size: 1.3rem; letter-spacing: -0.01em; }
-    .brand-text span { font-size: 12px; color: var(--ink-soft); }
-    .site-nav { display: flex; gap: 22px; }
-    .site-nav a { text-decoration: none; font-size: 15px; color: var(--ink-soft); }
-    .site-nav a:hover { color: var(--ink); }
-    .site-actions { display: flex; align-items: center; gap: 14px; }
-    .menu-btn { display: none; min-height: 44px; padding: 0 14px; border: 1px solid var(--line-strong); background: transparent; border-radius: 4px; font: inherit; }
+    .btn-line { border-color: var(--line-strong); color: var(--ink); background: transparent; }
+    .btn-line:hover { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .btn-big { min-height: 52px; padding: 0 28px; font-size: 15.5px; }
+
+    .site-header { position: sticky; top: 0; z-index: 30; border-bottom: 1px solid var(--line-strong); background: rgba(255,255,255,0.94); backdrop-filter: blur(6px); }
+    .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 66px; }
+    .brand { display: flex; align-items: center; gap: 14px; text-decoration: none; }
+    .brand-mark { width: 26px; height: 26px; border: 2px solid var(--blue); display: grid; place-items: center; }
+    .brand-mark::after { content: ""; width: 10px; height: 10px; background: var(--blue); }
+    .brand strong { font-family: var(--display); font-size: 1.06rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+    .brand span { display: none; }
+    .site-nav { display: flex; gap: 26px; }
+    .site-nav a { text-decoration: none; font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-soft); transition: color .16s; }
+    .site-nav a:hover { color: var(--red); }
+    .site-actions { display: flex; align-items: center; gap: 18px; }
+    .tel-link { font-weight: 600; text-decoration: none; white-space: nowrap; font-size: 14.5px; letter-spacing: 0.02em; }
+    .tel-link:hover { color: var(--red); }
+    .menu-btn { display: none; min-height: 44px; padding: 0 14px; border: 1px solid var(--line-strong); background: transparent; font: inherit; font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; }
     .menu-panel { display: none; }
-    .lede { font-size: clamp(1.02rem, 1.25vw, 1.2rem); color: var(--ink-soft); max-width: 62ch; }
-    .promise { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 14.5px; color: var(--ink-soft); max-width: 52ch; }
-    .band { padding: clamp(44px, 6vw, 80px) 0; }
-    .band-alt { background: var(--surface-alt, #F6F4F1); }
-    .band-title { margin-bottom: 26px; }
-    .zone-line { display: flex; flex-wrap: wrap; gap: 0; border-top: 1px solid var(--line); }
-    .zone-line span { padding: 16px 28px 16px 0; margin-right: 28px; border-right: 1px solid var(--line); font-family: var(--display); font-size: clamp(1.05rem, 1.8vw, 1.35rem); }
-    .faq-list { border-top: 1px solid var(--line); padding-top: 12px; }
-    .faq-list details { border-bottom: 1px solid var(--line); }
-    .faq-list summary { cursor: pointer; padding: 20px 0; font-family: var(--display); font-size: 1.15rem; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
-    .faq-list summary::-webkit-details-marker { display: none; }
-    .faq-list summary::after { content: "+"; color: var(--red); }
-    .faq-list details[open] summary::after { content: "\2212"; }
-    .faq-list details p { padding-bottom: 22px; color: var(--ink-soft); max-width: 70ch; }
-    .devis { padding: clamp(48px, 6vw, 88px) 0; border-top: 1px solid var(--line); }
-    .form-lead { margin-top: 10px; color: var(--ink-soft); }
-    .quote-form { margin-top: 28px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 28px; }
-    .field { display: grid; gap: 7px; }
+
+    .hero { border-bottom: 1px solid var(--line-strong); }
+    .hero .wrap { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: clamp(32px, 5vw, 72px); align-items: stretch; padding: clamp(40px, 6vw, 76px) 0; }
+    .hero-copy { display: flex; flex-direction: column; justify-content: center; }
+    .eyebrow { display: inline-block; font-size: 11.5px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--blue); }
+    .hero h1 { margin-top: 20px; font-size: clamp(2.5rem, 5.4vw, 4.6rem); font-weight: 600; text-transform: none; }
+    .hero h1 em { font-style: normal; color: var(--red); }
+    .hero .lede { margin-top: 22px; font-size: 1.1rem; color: var(--ink-soft); max-width: 44ch; }
+    .hero-actions { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 12px; }
+    .promise { margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13.5px; color: var(--ink-soft); max-width: 50ch; }
+    .hero-figure { position: relative; min-height: 420px; }
+    .hero-figure img { width: 100%; height: 100%; object-fit: cover; }
+    .hero-tag { position: absolute; left: 0; bottom: 0; background: var(--blue); border-top: 1px solid var(--blue-deep); border-right: 1px solid var(--blue-deep); padding: 14px 18px; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #f4f6f7; }
+
+    .proofs-band { background: var(--paper); padding: 26px 0; }
+    .proofs { display: grid; grid-template-columns: repeat(4, 1fr); border-bottom: 1px solid var(--line-strong); }
+    .proofs > div { padding: 24px 26px 26px 0; border-right: 1px solid var(--line); }
+    .proofs > div + div { padding-left: 26px; }
+    .proofs > div:last-child { border-right: 0; }
+    .proofs .k { font-family: var(--display); font-size: 1.55rem; font-weight: 700; letter-spacing: -0.02em; }
+    .proofs .v { margin-top: 8px; font-size: 13px; color: var(--ink-soft); line-height: 1.45; }
+
+    .band { padding: clamp(60px, 8vw, 112px) 0; border-bottom: 1px solid var(--line); }
+    .band-paper { background: var(--paper); }
+    .sec-head { display: grid; grid-template-columns: 90px 1fr; gap: 28px; align-items: start; margin-bottom: clamp(32px, 4vw, 52px); }
+    .sec-num { font-family: var(--display); font-size: 0.95rem; font-weight: 600; letter-spacing: 0.1em; color: var(--blue); }
+    .sec-title h2 { max-width: 22ch; }
+    .sec-title p { margin-top: 16px; max-width: 56ch; color: var(--ink-soft); font-size: 1.02rem; }
+
+    .paint { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(30px, 4vw, 64px); align-items: start; }
+    .paint-figure { margin: 0; }
+    .paint-figure img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+    .paint-figure figcaption { margin-top: 10px; font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-soft); }
+    .spec-list { border-top: 1px solid var(--line-strong); }
+    .spec-list article { display: grid; grid-template-columns: 54px 1fr; gap: 16px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+    .spec-list .n { font-family: var(--display); font-size: 1.02rem; font-weight: 700; letter-spacing: 0.04em; color: var(--red); padding-top: 2px; }
+    .spec-list h3 { text-transform: uppercase; letter-spacing: 0.02em; font-size: 1rem; }
+    .spec-list p { margin-top: 6px; font-size: 14.5px; color: var(--ink-soft); }
+
+    .sols { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line-strong); }
+    .sols div { padding: 26px 26px 30px 0; border-right: 1px solid var(--line); }
+    .sols div + div { padding-left: 26px; }
+    .sols div:last-child { border-right: 0; }
+    .sols h3 { text-transform: uppercase; letter-spacing: 0.03em; font-size: 1rem; }
+    .sols p { margin-top: 10px; font-size: 14.5px; color: var(--ink-soft); }
+
+    .ba { position: relative; aspect-ratio: 3 / 2; overflow: hidden; background: #dde6ea; border: 1px solid var(--line-strong); }
+    .ba img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .ba-before { clip-path: inset(0 50% 0 0); }
+    .ba-tag { position: absolute; top: 12px; z-index: 3; padding: 5px 10px; background: var(--ink); color: #fff; font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; }
+    .ba-tag.before { left: 12px; }
+    .ba-tag.after { right: 12px; }
+    .ba-range { position: absolute; left: 20px; right: 20px; bottom: 18px; z-index: 4; width: calc(100% - 40px); margin: 0; accent-color: var(--red); cursor: ew-resize; }
+    .projet { display: grid; grid-template-columns: 1.55fr 1fr; gap: clamp(28px, 4vw, 56px); align-items: end; }
+    .ba-figure { margin: 0; }
+    .ba-cap { margin-top: 10px; font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-soft); }
+    .notes { border-top: 1px solid var(--line-strong); }
+    .notes article { padding: 16px 0; border-bottom: 1px solid var(--line); }
+    .notes h3 { text-transform: uppercase; letter-spacing: 0.02em; font-size: 0.95rem; }
+    .notes p { margin-top: 6px; font-size: 14px; color: var(--ink-soft); }
+
+    .zone { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line-strong); border-left: 1px solid var(--line); }
+    .zone span { padding: 18px 20px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); font-family: var(--display); font-size: 1rem; font-weight: 600; letter-spacing: 0.02em; }
+    .zone span:first-child { color: var(--red); }
+
+    .faq { border-top: 1px solid var(--line-strong); }
+    .faq details { border-bottom: 1px solid var(--line); }
+    .faq summary { cursor: pointer; padding: 20px 0; font-family: var(--display); font-size: 1.08rem; font-weight: 600; letter-spacing: 0.01em; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: "+"; color: var(--red); font-family: var(--body); font-weight: 500; }
+    .faq details[open] summary::after { content: "\2212"; }
+    .faq details p { padding-bottom: 22px; color: var(--ink-soft); max-width: 70ch; font-size: 15px; }
+
+    .devis { background: var(--paper); }
+    .devis .wrap { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: clamp(30px, 5vw, 72px); align-items: start; }
+    .devis-intro h2 { max-width: 12ch; }
+    .devis-intro .promise { border-top-color: var(--line-strong); }
+    .devis-contact { margin-top: 26px; display: grid; gap: 4px; }
+    .devis-contact a { font-family: var(--display); font-size: 1.85rem; font-weight: 600; letter-spacing: -0.02em; text-decoration: none; }
+    .devis-contact a:hover { color: var(--red); }
+    .devis-contact small { font-size: 12.5px; color: var(--ink-soft); }
+    .quote-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 22px; }
+    .field { display: grid; gap: 6px; }
     .field-wide { grid-column: 1 / -1; }
-    .field label, .field .label { font-size: 13.5px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-soft); }
-    .field .opt { text-transform: none; letter-spacing: 0; opacity: .75; }
-    .field input, .field textarea { font: inherit; padding: 13px 14px; border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink); border-radius: 4px; }
+    .field label, .field .label { font-size: 11.5px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-soft); }
+    .field .opt { text-transform: none; letter-spacing: 0; opacity: .7; font-weight: 400; font-size: 11px; }
+    .field input, .field textarea { font: inherit; font-size: 15.5px; padding: 12px 13px; border: 1px solid var(--line-strong); background: var(--ground); color: var(--ink); border-radius: 0; transition: border-color .15s; }
+    .field input:focus, .field textarea:focus { border-color: var(--ink); outline: none; }
     .field textarea { resize: vertical; }
-    .checks { display: flex; flex-wrap: wrap; gap: 10px 22px; }
-    .checks label { display: inline-flex; align-items: center; gap: 8px; text-transform: none; letter-spacing: 0; font-size: 15px; color: var(--ink); }
-    .form-actions { display: grid; gap: 12px; justify-items: start; }
+    .checks { display: flex; flex-wrap: wrap; gap: 9px 20px; }
+    .checks label { display: inline-flex; align-items: center; gap: 7px; text-transform: none; letter-spacing: 0; font-size: 14px; font-weight: 400; color: var(--ink); }
+    .field input[type="checkbox"] { accent-color: var(--red); width: 16px; height: 16px; }
+    .form-actions { display: grid; gap: 10px; justify-items: start; }
     .form-error { color: var(--red-deep); font-weight: 600; }
-    .form-note { font-size: 13.5px; color: var(--ink-soft); }
-    .form-success { margin-top: 24px; padding: 18px 20px; border-left: 4px solid var(--red); font-size: 1.05rem; }
-    .site-footer { padding: clamp(36px, 5vw, 60px) 0 24px; background: var(--ink); color: #F3EFEA; }
-    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 32px; }
-    .site-footer strong { font-family: var(--display); font-size: 1.2rem; }
-    .site-footer p, .site-footer span, .site-footer a { display: block; margin-top: 8px; font-size: 14.5px; color: rgba(243,239,234,0.82); text-decoration: none; }
-    .site-footer .foot-label { margin-top: 18px; font-size: 11.5px; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(243,239,234,0.55); }
-    .footer-bottom { margin-top: 28px; padding-top: 18px; border-top: 1px solid rgba(243,239,234,0.2); display: flex; justify-content: space-between; gap: 16px; font-size: 13.5px; }
+    .form-note { font-size: 12.5px; color: var(--ink-soft); }
+    .form-success { margin-top: 22px; padding: 18px 20px; border-left: 3px solid var(--red); background: var(--ground); font-size: 1rem; }
+
+    .site-footer { background: var(--ink); color: #eef3f5; padding: clamp(44px, 5vw, 68px) 0 24px; }
+    .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 34px; }
+    .footer-grid strong { font-family: var(--display); font-size: 1.1rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+    .site-footer p, .site-footer span, .site-footer a { display: block; margin-top: 10px; font-size: 14px; color: rgba(238,243,245,0.8); text-decoration: none; }
+    .site-footer a:hover { color: #fff; }
+    .foot-label { margin-top: 20px; font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(238,243,245,0.55) !important; }
+    .footer-bottom { margin-top: 30px; padding-top: 18px; border-top: 1px solid rgba(238,243,245,0.2); display: flex; justify-content: space-between; gap: 16px; font-size: 12.5px; color: rgba(238,243,245,0.68); }
+    .footer-bottom a { display: inline; margin: 0; color: rgba(238,243,245,0.9); }
+
     .mobile-bar { display: none; }
-    @media (max-width: 900px) {
+
+    @media (max-width: 980px) {
       .site-nav { display: none; }
       .menu-btn { display: inline-block; }
-      .menu-panel { display: grid; gap: 2px; padding: 12px 24px 20px; background: #FFFFFF; border-bottom: 1px solid var(--line); }
-      .menu-panel a { padding: 12px 0; text-decoration: none; border-bottom: 1px solid var(--line); }
+      .menu-panel { display: grid; padding: 6px 28px 16px; background: #fff; border-bottom: 1px solid var(--line); }
+      .menu-panel[hidden] { display: none; }
+      .menu-panel a { padding: 13px 0; text-decoration: none; border-bottom: 1px solid var(--line); font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; }
       .tel-link { display: none; }
-      .quote-form { grid-template-columns: 1fr; }
+      .hero .wrap { grid-template-columns: 1fr; padding: clamp(30px, 5vw, 52px) 0; }
+      .hero-figure { min-height: 380px; order: -1; }
+      .sec-head { grid-template-columns: 1fr; gap: 10px; }
+      .paint { grid-template-columns: 1fr; }
+      .projet { grid-template-columns: 1fr; }
+      .devis .wrap { grid-template-columns: 1fr; }
       .footer-grid { grid-template-columns: 1fr; }
-      .mobile-bar { position: fixed; inset: auto 0 0 0; z-index: 30; display: grid; grid-template-columns: 1fr 1fr; background: #FFFFFF; border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom); }
-      .mobile-bar a { display: grid; place-items: center; min-height: 56px; text-decoration: none; font-weight: 600; }
+      .proofs { grid-template-columns: 1fr 1fr; }
+      .proofs > div:nth-child(2) { border-right: 0; }
+      .proofs > div:nth-child(3) { border-top: 1px solid var(--line); padding-left: 0; }
+      .proofs > div:nth-child(4) { border-top: 1px solid var(--line); }
+      .sols { grid-template-columns: 1fr; }
+      .sols div { border-right: 0; border-bottom: 1px solid var(--line); padding: 20px 0; }
+      .sols div + div { padding-left: 0; }
+      .zone { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 720px) {
+      .quote-form { grid-template-columns: 1fr; }
+      .zone { grid-template-columns: 1fr; }
+      .footer-bottom { flex-direction: column; }
+      .mobile-bar { position: fixed; inset: auto 0 0 0; z-index: 40; display: grid; grid-template-columns: 1fr 1fr; background: #fff; border-top: 1px solid var(--line-strong); padding-bottom: env(safe-area-inset-bottom); }
+      .mobile-bar a { display: grid; place-items: center; min-height: 56px; text-decoration: none; font-weight: 600; font-size: 14.5px; }
       .mb-call { border-right: 1px solid var(--line); }
-      .mb-quote { background: var(--red); color: #FFFFFF; }
+      .mb-quote { background: var(--red); color: #fff; }
       body { padding-bottom: 56px; }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       * { animation: none !important; transition: none !important; }
     }
-
-    .studio-gabarit { --display: "Bricolage Grotesque", "Arial Narrow", sans-serif; }
-    .studio-gabarit .sheet { background-image: linear-gradient(to right, rgba(28,25,23,.05) 1px, transparent 1px); background-size: 96px 100%; }
-    .studio-gabarit .hero { padding: clamp(40px, 5vw, 72px) 0 clamp(30px, 4vw, 56px); border-bottom: 1px solid var(--line); }
-    .studio-gabarit .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(24px, 4vw, 60px); align-items: start; }
-    .studio-gabarit .hero h1 { font-size: clamp(2.4rem, 5.2vw, 4.4rem); }
-    .studio-gabarit .hero-actions { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 12px; }
-    .studio-gabarit .plate { position: relative; border: 1px solid var(--line-strong); padding: 14px; background: var(--surface); }
-    .studio-gabarit .plate img { width: 100%; }
-    .studio-gabarit .plate .dim { position: absolute; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; letter-spacing: .06em; color: var(--ink-soft); background: var(--surface); padding: 2px 6px; border: 1px solid var(--line); }
-    .studio-gabarit .plate .dim-w { top: 50%; left: 50%; transform: translate(-50%,-50%); }
-    .studio-gabarit .plate .dim-h { top: 8px; right: 10px; }
-    .studio-gabarit .plate .dim-v { bottom: 10px; left: 10px; }
-    .studio-gabarit .plate svg { position: absolute; inset: 14px; width: calc(100% - 28px); height: calc(100% - 28px); pointer-events: none; }
-    .studio-gabarit .proofs .proof-grid { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line-strong); }
-    .studio-gabarit .proofs .proof-grid div { padding: 20px 18px 22px 0; border-right: 1px solid var(--line); }
-    .studio-gabarit .proofs .proof-grid div + div { padding-left: 18px; }
-    .studio-gabarit .proofs .proof-grid strong { display: block; font-family: var(--display); font-size: 1.35rem; }
-    .studio-gabarit .proofs .proof-grid span { display: block; margin-top: 8px; font-size: 14px; color: var(--ink-soft); }
-    .studio-gabarit .proofs .proof-grid em { display: block; margin-top: 12px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-style: normal; font-size: 11px; letter-spacing: .08em; color: var(--red); }
-    .studio-gabarit .pieces { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
-    .studio-gabarit .piece { border: 1px solid var(--line-strong); padding: 18px; background: var(--surface); }
-    .studio-gabarit .piece .letter { font-family: var(--display); font-size: 2.6rem; line-height: 1; color: var(--red); }
-    .studio-gabarit .piece h3 { margin-top: 14px; font-size: 1.15rem; }
-    .studio-gabarit .piece p { margin-top: 8px; color: var(--ink-soft); font-size: 15px; }
-    .studio-gabarit .piece .stamp { margin-top: 16px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; letter-spacing: .08em; color: var(--ink-soft); }
-    .studio-gabarit .steps { counter-reset: step; margin-top: 30px; border-top: 1px solid var(--line); }
-    .studio-gabarit .steps li { counter-increment: step; list-style: none; display: grid; grid-template-columns: 56px minmax(0,1fr); gap: 18px; padding: 18px 0; border-bottom: 1px solid var(--line); }
-    .studio-gabarit .steps li::before { content: counter(step, decimal-leading-zero); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; letter-spacing: .08em; color: var(--red); padding-top: 4px; }
-    .studio-gabarit .steps strong { display: block; font-family: var(--display); font-size: 1.1rem; }
-    .studio-gabarit .steps span { color: var(--ink-soft); font-size: 15px; }
-    .studio-gabarit .sol-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-    .studio-gabarit .sol-grid div { border-top: 2px solid var(--ink); padding-top: 14px; }
-    .studio-gabarit .sol-grid p { margin-top: 8px; color: var(--ink-soft); font-size: 15px; }
-    .studio-gabarit .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
-    .studio-gabarit .pair figure { margin: 0; border: 1px solid var(--line-strong); padding: 12px; }
-    .studio-gabarit .pair figcaption { margin-top: 10px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; letter-spacing: .06em; color: var(--ink-soft); }
-    .studio-gabarit .zone-line span { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; letter-spacing: .04em; }
-    @media (max-width: 900px) { .studio-gabarit .hero-grid { grid-template-columns: 1fr; } .studio-gabarit .proofs .proof-grid { grid-template-columns: 1fr 1fr; } .studio-gabarit .pieces { grid-template-columns: 1fr; } .studio-gabarit .sol-grid { grid-template-columns: 1fr; } .studio-gabarit .pair { grid-template-columns: 1fr; } }
   </style>
 </head>
-<body class="studio studio-gabarit">
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
   <header class="site-header">
-    <a class="brand" href="#top">
-      <span class="brand-mark" aria-hidden="true"></span>
-      <span class="brand-text"><strong>Mercier</strong><span>Peinture &amp; Rénovation · Saint-Julien</span></span>
-    </a>
-    <nav class="site-nav" aria-label="Navigation principale">
-      <a href="#peinture">Peinture</a>
-      <a href="#platrerie-sols">Plâtrerie &amp; sols</a>
-      <a href="#projet-complet">Pièce clé en main</a>
-      <a href="#zone">Secteur</a>
-      <a href="#faq">Questions</a>
-    </nav>
-    <div class="site-actions">
-      <a class="tel-link" href="tel:+33652883363">06 52 88 33 63</a>
-      <a class="btn btn-red" href="#devis">Demander un devis</a>
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-gabarit">Menu</button>
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="Mercier Peinture et Rénovation — accueil">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <strong>Mercier</strong>
+        <span>Peinture &amp; Rénovation</span>
+      </a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <a href="#peinture">Peinture</a>
+        <a href="#platrerie-sols">Plâtrerie &amp; sols</a>
+        <a href="#projet-complet">Une pièce</a>
+        <a href="#zone">Secteur</a>
+        <a href="#faq">Questions</a>
+      </nav>
+      <div class="site-actions">
+        <a class="tel-link" href="tel:+33652883363">06 52 88 33 63</a>
+        <a class="btn btn-red" href="#devis">Demander un devis</a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-signature">Menu</button>
+      </div>
     </div>
   </header>
-  <div class="menu-panel" id="menu-gabarit" hidden>
+  <div class="menu-panel" id="menu-signature" hidden>
     <a href="#peinture">Peinture</a>
     <a href="#platrerie-sols">Plâtrerie &amp; sols</a>
-    <a href="#projet-complet">Pièce clé en main</a>
+    <a href="#projet-complet">Une pièce</a>
     <a href="#zone">Secteur</a>
     <a href="#faq">Questions</a>
     <a href="#devis">Demander un devis</a>
   </div>
 
   <main id="contenu">
-    <section id="top" class="hero sheet">
-      <div class="wrap hero-grid">
-        <div>
-          <h1>Peinture et plâtrerie à Saint-Julien-en-Genevois</h1>
-          <p class="lede" style="margin-top:18px;">Nous préparons, lissons et peignons votre logement avant un emménagement ou une rénovation, avec la rigueur d’un artisan diplômé.</p>
+    <section id="top" class="hero">
+      <div class="wrap">
+        <div class="hero-copy">
+          <span class="eyebrow">Saint-Julien-en-Genevois · Viry · Pays de Gex</span>
+          <h1>Peinture et plâtrerie à <em>Saint-Julien-en-Genevois</em>.</h1>
+          <p class="lede">Nous préparons et peignons votre logement avant un emménagement ou une rénovation. Un seul interlocuteur, du support aux finitions.</p>
           <div class="hero-actions">
             <a class="btn btn-red btn-big" href="tel:+33652883363">Appeler · 06 52 88 33 63</a>
-            <a class="btn btn-ghost btn-big" href="#devis">Demander un devis</a>
+            <a class="btn btn-line btn-big" href="#devis">Demander un devis</a>
           </div>
-          <p class="promise">Réponse et devis sous 48 h lorsque le projet est suffisamment détaillé.</p>
+          <p class="promise">Nous vous répondons sous 48 h. Lorsque le projet est suffisamment détaillé, nous pouvons établir le devis dans ce délai.</p>
         </div>
-        <div class="plate">
-          <img src="assets/piece.jpg" width="1600" height="1067" alt="Relevé de chantier : pièce à repeindre (visuel d'illustration)">
-          <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-            <line x1="4" y1="94" x2="96" y2="94" stroke="rgba(28,25,23,.45)" stroke-width=".4" />
-            <line x1="4" y1="90" x2="4" y2="98" stroke="rgba(28,25,23,.45)" stroke-width=".4" />
-            <line x1="96" y1="90" x2="96" y2="98" stroke="rgba(28,25,23,.45)" stroke-width=".4" />
-            <line x1="6" y1="8" x2="6" y2="88" stroke="rgba(28,25,23,.3)" stroke-width=".4" />
-          </svg>
-          <span class="dim dim-w">SURFACE À TRAITER — À RELEVER</span>
-          <span class="dim dim-h">PIÈCE 01</span>
-          <span class="dim dim-v">ÉCHELLE 1:50 · PLAN DE COUPE</span>
-        </div>
+        <figure class="hero-figure">
+          <img src="assets/lumiere.jpg" width="1400" height="1750" alt="Intérieur baigné de lumière rasante, finitions nettes (visuel d'illustration)">
+          <figcaption class="hero-tag">Chantier soigné — visuel d'illustration</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="band proofs">
+    <section class="proofs-band" aria-label="Repères de confiance">
       <div class="wrap">
-        <h2 class="band-title">Quatre repères, vérifiés.</h2>
-        <div class="proof-grid">
-          <div><strong>12 ans d’expérience</strong><span>Savoir-faire terrain en peinture et rénovation</span><em>RÉF. 01</em></div>
-          <div><strong>CAP &amp; Bac Pro</strong><span>Diplômes d’artisan peintre en bâtiment</span><em>RÉF. 02</em></div>
-          <div><strong>Ponçage aspiré</strong><span>Matériel professionnel avec aspiration</span><em>RÉF. 03</em></div>
-          <div><strong>Réponse sous 48 h</strong><span>Devis établi sous 48 h si le projet est détaillé</span><em>RÉF. 04</em></div>
+        <div class="proofs">
+          <div><div class="k">12 ans</div><div class="v">d'expérience en peinture et rénovation.</div></div>
+          <div><div class="k">CAP &amp; Bac Pro</div><div class="v">Diplômes d'artisan peintre en bâtiment.</div></div>
+          <div><div class="k">Aspiration</div><div class="v">Matériel professionnel : moins de poussière.</div></div>
+          <div><div class="k">48 h</div><div class="v">Réponse rapide ; devis sous 48 h si le projet est détaillé.</div></div>
         </div>
       </div>
     </section>
 
     <section id="peinture" class="band">
       <div class="wrap">
-        <h2 class="band-title">Trois vues de la même finition.</h2>
-        <div class="pieces">
-          <article class="piece"><span class="letter">A</span><h3>Murs, plafonds &amp; boiseries</h3><p>Matières mates et satinées appliquées au rouleau et au pinceau.</p><span class="stamp">PIÈCE 1 · RÉSERVE 1</span></article>
-          <article class="piece"><span class="letter">B</span><h3>Enduits, lissage &amp; rebouchage</h3><p>Préparation du support : on ne peint pas sur un mur qui n’est pas prêt.</p><span class="stamp">PIÈCE 2 · RÉSERVE 2</span></article>
-          <article class="piece"><span class="letter">C</span><h3>Finitions minérales &amp; façades</h3><p>Effets de matière, patines et finitions extérieures durables.</p><span class="stamp">PIÈCE 3 · RÉSERVE 3</span></article>
+        <div class="sec-head">
+          <span class="sec-num">01 / Peinture</span>
+          <div class="sec-title">
+            <h2>La peinture, du support à la finition.</h2>
+            <p>Une belle finition commence par un support préparé. Nous rebouchons, lissons et ponçons avant de choisir la peinture, selon la pièce et sa lumière.</p>
+          </div>
         </div>
-        <ol class="steps">
-          <li><div><strong>Relevé du chantier</strong><span>On mesure, on note l’état des murs et on cadre le planning.</span></div></li>
-          <li><div><strong>Préparation du support</strong><span>Rebouchage, lissage, aspiration : la couleur ne tient que sur un support prêt.</span></div></li>
-          <li><div><strong>Application et finitions</strong><span>Deux couches, contrôle de la teinte à la lumière du jour, nettoyage du poste.</span></div></li>
-        </ol>
+        <div class="paint">
+          <figure class="paint-figure">
+            <img src="assets/stock/painter-craft.jpg" width="1200" height="800" alt="Préparation et application de la peinture (visuel d'illustration)">
+            <figcaption>Préparation du support — visuel d'illustration</figcaption>
+          </figure>
+          <div class="spec-list">
+            <article><span class="n">01</span><div><h3>Murs, plafonds &amp; boiseries</h3><p>Matières mates et satinées, appliquées au rouleau et au pinceau.</p></div></article>
+            <article><span class="n">02</span><div><h3>Enduits, lissage &amp; rebouchage</h3><p>Préparation du support : on ne peint pas sur un mur qui n'est pas prêt.</p></div></article>
+            <article><span class="n">03</span><div><h3>Finitions décoratives</h3><p>Effets de matière, patines et granularité, choisis selon la lumière du lieu.</p></div></article>
+            <article><span class="n">04</span><div><h3>Boiseries &amp; façades</h3><p>Extérieur : protection, ponçage, lissage et finition durable.</p></div></article>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="platrerie-sols" class="band band-alt">
+    <section id="platrerie-sols" class="band band-paper">
       <div class="wrap">
-        <h2 class="band-title">Plâtrerie et sols, dessinés sur la même pièce.</h2>
-        <div class="sol-grid">
+        <div class="sec-head">
+          <span class="sec-num">02 / Plâtrerie</span>
+          <div class="sec-title">
+            <h2>Le placo et les sols, avec la peinture.</h2>
+            <p>Une rénovation menée d'un seul tenant : cloisons, enduits et revêtements de sol coordonnés avec le chantier peinture.</p>
+          </div>
+        </div>
+        <div class="sols">
           <div><h3>Plâtrerie &amp; placo</h3><p>Reprise de cloisons, doublages et ratissage de bandes.</p></div>
           <div><h3>Enduits de lissage</h3><p>Enduit de rebouchage et lissage fin, prêt à peindre.</p></div>
           <div><h3>Revêtements de sols</h3><p>Pose de sols souples et stratifiés après le chantier peinture.</p></div>
@@ -244,18 +315,43 @@
 
     <section id="projet-complet" class="band">
       <div class="wrap">
-        <h2 class="band-title">Avant / après, sur la même pièce.</h2>
-        <div class="pair">
-          <figure><img src="assets/stock/room-before.jpg" width="1200" height="800" alt="Pièce avant travaux (visuel d'illustration)"><figcaption>VUE A — AVANT TRAVAUX</figcaption></figure>
-          <figure><img src="assets/piece.jpg" width="1600" height="1067" alt="Pièce après travaux (visuel d'illustration)"><figcaption>VUE B — APRÈS PASSAGE DU LOT PEINTURE</figcaption></figure>
+        <div class="sec-head">
+          <span class="sec-num">03 / Une pièce</span>
+          <div class="sec-title">
+            <h2>Une pièce reprise en entier, un seul interlocuteur.</h2>
+            <p>Placo, peinture et sol repris ensemble, avec un planning unique et un seul point de contact.</p>
+          </div>
+        </div>
+        <div class="projet">
+          <figure class="ba-figure">
+            <div class="ba" data-ba>
+              <img class="ba-after" src="assets/piece.jpg" width="1600" height="1067" alt="Pièce après travaux de peinture (visuel d'illustration)">
+              <img class="ba-before" src="assets/stock/room-before.jpg" width="1200" height="800" alt="Pièce avant travaux (visuel d'illustration)">
+              <span class="ba-tag before">Avant</span>
+              <span class="ba-tag after">Après</span>
+              <input class="ba-range" type="range" min="0" max="100" value="50" step="1" aria-label="Comparer la pièce avant et après travaux">
+            </div>
+            <figcaption class="ba-cap">Curseur de comparaison — visuels d'illustration</figcaption>
+          </figure>
+          <div class="notes">
+            <article><h3>Une pièce, un seul interlocuteur</h3><p>Placo, peinture et sol repris ensemble, avec un planning unique.</p></article>
+            <article><h3>Des finitions nettes</h3><p>Angles et raccords repris au ponçage avant toute couleur.</p></article>
+            <article><h3>Un chantier propre</h3><p>Protection, aspiration et nettoyage du poste en fin de journée.</p></article>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="zone" class="band band-alt">
+    <section id="zone" class="band band-paper">
       <div class="wrap">
-        <h2 class="band-title">Communes desservies.</h2>
-        <div class="zone-line">
+        <div class="sec-head">
+          <span class="sec-num">04 / Secteur</span>
+          <div class="sec-title">
+            <h2>Nous intervenons autour de Saint-Julien et jusqu'au Pays de Gex.</h2>
+            <p>Un ancrage local, des chantiers suivis de près.</p>
+          </div>
+        </div>
+        <div class="zone">
           <span>Saint-Julien-en-Genevois</span><span>Viry</span><span>Valleiry</span><span>Archamps</span><span>Neydens</span><span>Pays de Gex</span>
         </div>
       </div>
@@ -263,25 +359,38 @@
 
     <section id="faq" class="band">
       <div class="wrap">
-        <h2 class="band-title">Questions fréquentes.</h2>
-        <div class="faq-list">
+        <div class="sec-head">
+          <span class="sec-num">05 / Questions</span>
+          <div class="sec-title">
+            <h2>Les questions qu'on nous pose le plus.</h2>
+            <p>Des réponses concrètes, sans promesse en l'air.</p>
+          </div>
+        </div>
+        <div class="faq">
           <details open><summary>En combien de temps un chantier est-il réalisé ?</summary><p>Tout dépend du volume de préparation et du nombre de pièces. Un devis établi sous 48 h vous précise le planning réel du chantier.</p></details>
           <details><summary>Intervenez-vous dans le logement occupé ?</summary><p>Oui. Nous organisons le chantier pièce par pièce pour limiter la gêne et les poussières.</p></details>
-          <details><summary>Que faut-il préparer avant votre arrivée ?</summary><p>L’accès à la pièce et le dégagement du mobilier. Protection, aspiration et nettoyage font partie de notre travail.</p></details>
+          <details><summary>Que faut-il préparer avant votre arrivée ?</summary><p>Simplement l'accès à la pièce et le dégagement du mobilier. Protection, aspiration et nettoyage font partie de notre travail.</p></details>
           <details><summary>Peinture, plâtrerie et sols : un seul interlocuteur ?</summary><p>Oui. Une pièce reprise en placo, peinte et posée au sol reste pilotée par nous, du premier passage au sol.</p></details>
         </div>
       </div>
     </section>
 
-    <section id="devis" class="devis">
+    <section id="devis" class="band devis">
       <div class="wrap">
-        <h2>Demander un devis</h2>
-        <p class="form-lead">Nous vous répondons sous 48 h. Plus votre projet est détaillé, plus le devis est précis.</p>
+        <div class="devis-intro">
+          <span class="eyebrow">06 / Devis</span>
+          <h2>Demander un devis.</h2>
+          <p class="promise">Nous vous répondons sous 48 h. Plus votre projet est détaillé, plus le devis est précis.</p>
+          <div class="devis-contact">
+            <a href="tel:+33652883363">06 52 88 33 63</a>
+            <small>Du lundi au samedi, 7 h 30 – 18 h 30.</small>
+          </div>
+        </div>
         <form class="quote-form" novalidate>
-          <div class="field"><label for="f-nom">Nom et prénom</label><input id="f-nom" name="nom" type="text" required autocomplete="name"></div>
-          <div class="field"><label for="f-tel">Téléphone</label><input id="f-tel" name="tel" type="tel" required autocomplete="tel" inputmode="tel"></div>
-          <div class="field"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" required autocomplete="email"></div>
-          <div class="field"><label for="f-commune">Commune du chantier</label><input id="f-commune" name="commune" type="text" required list="communes"><datalist id="communes"><option>Saint-Julien-en-Genevois</option><option>Viry</option><option>Valleiry</option><option>Archamps</option><option>Neydens</option><option>Dulans</option><option>Chevry</option><option>Jonzier-Épagny</option><option>Presinge</option><option>Cessy</option><option>Vernoux</option></datalist></div>
+          <div class="field"><label for="s-nom">Nom et prénom</label><input id="s-nom" name="nom" type="text" required autocomplete="name"></div>
+          <div class="field"><label for="s-tel">Téléphone</label><input id="s-tel" name="tel" type="tel" required autocomplete="tel" inputmode="tel"></div>
+          <div class="field"><label for="s-email">E-mail</label><input id="s-email" name="email" type="email" required autocomplete="email"></div>
+          <div class="field"><label for="s-commune">Commune du chantier</label><input id="s-commune" name="commune" type="text" required list="communes"></div>
           <div class="field field-wide"><span class="label">Prestations souhaitées</span>
             <div class="checks">
               <label><input type="checkbox" name="prestations" value="Peinture intérieure"> Peinture intérieure</label>
@@ -292,65 +401,82 @@
               <label><input type="checkbox" name="prestations" value="Rénovation complète"> Rénovation complète</label>
             </div>
           </div>
-          <div class="field"><label for="f-surface">Surface approximative (m²) <span class="opt">facultatif</span></label><input id="f-surface" name="surface" type="text" inputmode="numeric"></div>
-          <div class="field"><label for="f-periode">Période souhaitée <span class="opt">facultatif</span></label><input id="f-periode" name="periode" type="text" placeholder="ex. septembre"></div>
-          <div class="field field-wide"><label for="f-desc">Description du chantier</label><textarea id="f-desc" name="description" rows="5" required placeholder="Pièces à peindre, état des murs, accessibilité, délais…"></textarea></div>
-          <div class="field field-wide"><label for="f-photos">Photos du chantier <span class="opt">facultatif</span></label><input id="f-photos" name="photos" type="file" multiple accept="image/*"></div>
+          <div class="field"><label for="s-surface">Surface approximative (m²) <span class="opt">facultatif</span></label><input id="s-surface" name="surface" type="text" inputmode="numeric"></div>
+          <div class="field"><label for="s-periode">Période souhaitée <span class="opt">facultatif</span></label><input id="s-periode" name="periode" type="text" placeholder="ex. septembre"></div>
+          <div class="field field-wide"><label for="s-desc">Description du chantier</label><textarea id="s-desc" name="description" rows="5" required placeholder="Pièces à peindre, état des murs, accessibilité, délais…"></textarea></div>
+          <div class="field field-wide"><label for="s-photos">Photos du chantier <span class="opt">facultatif</span></label><input id="s-photos" name="photos" type="file" multiple accept="image/*"></div>
           <div class="field field-wide form-actions">
             <p class="form-error" role="alert" hidden></p>
             <button class="btn btn-red btn-big" type="submit">Envoyer ma demande</button>
-            <p class="form-note">Les images envoyées ici restent locales à cette maquette : aucun envoi réel n’est effectué.</p>
+            <p class="form-note">Les images restent locales à cette maquette : aucun envoi réel n'est effectué.</p>
           </div>
         </form>
         <p class="form-success" role="status" hidden>Demande enregistrée. Nous vous répondons sous 48 h.</p>
       </div>
+      <datalist id="communes">
+        <option>Saint-Julien-en-Genevois</option><option>Viry</option><option>Valleiry</option><option>Archamps</option><option>Neydens</option><option>Pays de Gex</option><option>Chevry</option><option>Jonzier-Épagny</option><option>Cessy</option><option>Vernoux</option>
+      </datalist>
     </section>
   </main>
+
   <footer class="site-footer">
     <div class="wrap footer-grid">
-      <div><strong>Mercier Peinture et Rénovation</strong><p>Peinture intérieure et extérieure, enduits, plâtrerie et sols à Saint-Julien-en-Genevois et dans le Pays de Gex.</p></div>
+      <div><strong>Mercier</strong><p>Peinture intérieure et extérieure, enduits, plâtrerie et sols à Saint-Julien-en-Genevois et dans le Pays de Gex.</p></div>
       <div><span class="foot-label">Contact</span><a href="tel:+33652883363">06 52 88 33 63</a><span class="foot-label">Secteur</span><span>Saint-Julien-en-Genevois · Viry · Valleiry · Archamps · Neydens</span></div>
       <div><span class="foot-label">À finaliser</span><span>Logo définitif, e-mail et mentions légales à confirmer. Les photos présentes sont des visuels d'illustration.</span></div>
     </div>
-    <div class="wrap footer-bottom"><span>© Mercier Peinture et Rénovation — Le Gabarit</span><a href="index.html">← Retour au portail</a></div>
+    <div class="wrap footer-bottom"><span>© Mercier Peinture et Rénovation — Signature</span><a href="index.html">← Retour au portail</a></div>
   </footer>
 
   <div class="mobile-bar">
     <a class="mb-call" href="tel:+33652883363">06 52 88 33 63</a>
     <a class="mb-quote" href="#devis">Demander un devis</a>
   </div>
-    <script>
-      (() => {
-        const form = document.querySelector(".quote-form");
-        const error = document.querySelector(".form-error");
-        const success = document.querySelector(".form-success");
-        const menuBtn = document.querySelector(".menu-btn");
-        const menu = document.querySelector(".menu-panel");
-        if (menuBtn && menu) {
-          menuBtn.addEventListener("click", () => {
-            const open = menu.hasAttribute("hidden");
-            if (open) { menu.removeAttribute("hidden"); } else { menu.setAttribute("hidden", ""); }
-            menuBtn.setAttribute("aria-expanded", String(open));
-          });
-          menu.addEventListener("click", (e) => { if (e.target.tagName === "A") { menu.setAttribute("hidden", ""); menuBtn.setAttribute("aria-expanded", "false"); } });
-        }
-        if (!form) return;
-        form.addEventListener("submit", (e) => {
-          e.preventDefault();
-          const required = Array.from(form.querySelectorAll("[required]"));
-          const missing = required.filter((el) => !el.value.trim() || (el.type === "email" && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value)));
-          if (missing.length) {
-            error.hidden = false;
-            error.textContent = missing.length === 1 ? "Un champ obligatoire est manquant." : missing.length + " champs obligatoires sont manquants.";
-            missing[0].focus();
-            return;
-          }
-          error.hidden = true;
-          success.hidden = false;
-          form.hidden = true;
-          success.focus && success.focus();
+
+  <script>
+    (() => {
+      const menuBtn = document.querySelector(".menu-btn");
+      const menu = document.querySelector(".menu-panel");
+      if (menuBtn && menu) {
+        menuBtn.addEventListener("click", () => {
+          const open = menu.hasAttribute("hidden");
+          if (open) menu.removeAttribute("hidden"); else menu.setAttribute("hidden", "");
+          menuBtn.setAttribute("aria-expanded", String(open));
         });
-      })();
-    </script>
+        menu.addEventListener("click", (e) => {
+          if (e.target.tagName === "A") { menu.setAttribute("hidden", ""); menuBtn.setAttribute("aria-expanded", "false"); }
+        });
+      }
+
+      document.querySelectorAll("[data-ba]").forEach((ba) => {
+        const before = ba.querySelector(".ba-before");
+        const range = ba.querySelector(".ba-range");
+        if (!before || !range) return;
+        const update = () => { before.style.clipPath = "inset(0 " + (100 - Number(range.value)) + "% 0 0)"; };
+        range.addEventListener("input", update);
+        update();
+      });
+
+      const form = document.querySelector(".quote-form");
+      const error = document.querySelector(".form-error");
+      const success = document.querySelector(".form-success");
+      if (!form) return;
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const required = Array.from(form.querySelectorAll("[required]"));
+        const missing = required.filter((el) => !el.value.trim() || (el.type === "email" && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value)));
+        if (missing.length) {
+          error.hidden = false;
+          error.textContent = missing.length === 1 ? "Un champ obligatoire est manquant." : missing.length + " champs obligatoires sont manquants.";
+          missing[0].focus();
+          return;
+        }
+        error.hidden = true;
+        success.hidden = false;
+        form.hidden = true;
+        success.focus && success.focus();
+      });
+    })();
+  </script>
 </body>
 </html>

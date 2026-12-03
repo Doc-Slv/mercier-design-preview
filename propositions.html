@@ -3,54 +3,58 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mercier Peinture et Rénovation — Trois nouvelles propositions</title>
-  <meta name="description" content="Trois nouvelles directions de site pour Mercier Peinture et Rénovation, générées avec le skill impeccable : Pigment &amp; Contact, Le Gabarit, Le Trait Masqué.">
+  <title>Mercier Peinture et Rénovation — Trois propositions</title>
+  <meta name="description" content="Trois directions de site haut de gamme pour Mercier Peinture et Rénovation : Galerie, Signature et Atelier doux.">
   <link rel="stylesheet" href="site-core.css">
   <style>
     :root {
-      --ground: #FFFFFF;
-      --surface: #FFFFFF;
-      --ink: #1C1917;
-      --ink-soft: #57524E;
-      --line: rgba(28, 25, 23, 0.16);
-      --red: #B1141E;
+      --ground: #fdfaf6;
+      --surface: #ffffff;
+      --ink: #464240;
+      --ink-soft: #6f6a66;
+      --line: rgba(70, 66, 64, 0.16);
+      --red: #b1141e;
+      --display: "Newsreader", Georgia, serif;
       --body: "Work Sans", system-ui, -apple-system, sans-serif;
-      --display: "Archivo", "Arial Narrow", sans-serif;
     }
+    @font-face { font-family: "Newsreader"; src: url("fonts/newsreader.ttf") format("truetype"); font-weight: 200 800; font-style: normal; font-display: swap; }
+    @font-face { font-family: "Work Sans"; src: url("fonts/work-sans.ttf") format("truetype"); font-weight: 100 900; font-style: normal; font-display: swap; }
     * { box-sizing: border-box; }
-    body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.6; }
+    body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.65; }
     a { color: inherit; }
     .wrap { width: min(100% - 48px, 1180px); margin-inline: auto; }
-    .top { border-bottom: 1px solid var(--line); }
+    .top { border-bottom: 1px solid var(--line); background: rgba(253,250,246,0.92); }
     .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 16px 0; }
     .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
-    .brand-mark { width: 10px; height: 32px; background: var(--red); }
-    .brand span { display: grid; }
-    .brand strong { font-family: var(--display); font-size: 1.25rem; }
-    .brand em { font-style: normal; font-size: 12px; color: var(--ink-soft); }
+    .brand-mark { width: 10px; height: 34px; background: var(--red); border-radius: 2px; }
+    .brand span { display: grid; line-height: 1.1; }
+    .brand strong { font-family: var(--display); font-size: 1.35rem; font-weight: 600; }
+    .brand em { font-style: normal; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-soft); }
     .back { font-size: 14.5px; text-decoration: none; border-bottom: 1px solid var(--line); padding-bottom: 2px; }
-    .intro { padding: clamp(38px, 5vw, 70px) 0 clamp(24px, 3vw, 40px); }
-    .intro h1 { font-family: var(--display); font-weight: 700; font-size: clamp(2.1rem, 4.4vw, 3.6rem); line-height: 1.05; letter-spacing: -0.02em; margin: 0; max-width: 20ch; }
-    .intro p { margin: 18px 0 0; max-width: 66ch; color: var(--ink-soft); }
+    .back:hover { border-color: var(--red); }
+    .intro { padding: clamp(40px, 5vw, 74px) 0 clamp(24px, 3vw, 40px); }
+    .intro .eyebrow { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--red); }
+    .intro h1 { font-family: var(--display); font-weight: 500; font-size: clamp(2.2rem, 4.4vw, 3.7rem); line-height: 1.06; letter-spacing: -0.015em; margin: 14px 0 0; max-width: 20ch; }
+    .intro p { margin: 18px 0 0; max-width: 68ch; color: var(--ink-soft); }
     .intro .note { margin-top: 16px; font-size: 14px; color: var(--ink-soft); }
-    .grid { display: grid; gap: 26px; padding-bottom: clamp(40px, 6vw, 80px); }
-    .card { border: 1px solid var(--line); background: var(--surface); }
-    .preview { height: 380px; overflow: hidden; border-bottom: 1px solid var(--line); }
-    .preview iframe { width: 1280px; height: 820px; border: 0; transform: scale(.45); transform-origin: top left; }
-    .body { padding: 24px; display: grid; gap: 12px; }
+    .grid { display: grid; gap: 28px; padding-bottom: clamp(44px, 6vw, 84px); }
+    .card { border: 1px solid var(--line); background: var(--surface); border-radius: 16px; overflow: hidden; }
+    .preview { height: 400px; overflow: hidden; border-bottom: 1px solid var(--line); background: #f2ede6; }
+    .preview iframe { width: 1280px; height: 840px; border: 0; transform: scale(.46); transform-origin: top left; }
+    .body { padding: 26px; display: grid; gap: 12px; }
     .body .tag { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-soft); }
-    .body h2 { font-family: var(--display); font-size: 1.7rem; margin: 0; }
+    .body h2 { font-family: var(--display); font-size: 1.8rem; font-weight: 500; margin: 0; }
     .body p { margin: 0; color: var(--ink-soft); }
     .chips { display: flex; flex-wrap: wrap; gap: 8px; }
-    .chip { display: inline-flex; align-items: center; gap: 7px; font-size: 13px; border: 1px solid var(--line); padding: 5px 10px; border-radius: 4px; }
-    .dot { width: 12px; height: 12px; border: 1px solid rgba(0,0,0,.15); }
+    .chip { display: inline-flex; align-items: center; gap: 7px; font-size: 13px; border: 1px solid var(--line); padding: 5px 10px; border-radius: 8px; background: var(--ground); }
+    .dot { width: 12px; height: 12px; border: 1px solid rgba(70,66,64,.18); border-radius: 3px; }
     .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
-    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 20px; border: 1px solid transparent; border-radius: 4px; font-weight: 600; text-decoration: none; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 20px; border: 1px solid transparent; border-radius: 10px; font-weight: 600; text-decoration: none; font-size: 15px; }
     .btn-red { background: var(--red); color: #FFFFFF; }
     .btn-red:hover { background: #8E0F17; }
     .btn-ghost { border-color: var(--line); background: transparent; }
     .btn-ghost:hover { border-color: var(--ink); }
-    .foot { border-top: 1px solid var(--line); padding: 22px 0 40px; font-size: 14px; color: var(--ink-soft); }
+    .foot { border-top: 1px solid var(--line); padding: 22px 0 44px; font-size: 14px; color: var(--ink-soft); }
     @media (max-width: 760px) { .preview { height: 420px; } .preview iframe { width: 100%; height: 100%; transform: none; } }
   </style>
 </head>
@@ -64,22 +68,23 @@
 
   <main>
     <section class="intro wrap">
-      <h1>Trois nouveaux rendus, construits pour cette fois.</h1>
-      <p>Ces trois maquettes ne sont pas des déclinaisons de couleur : ce sont trois mondes visuels différents pour le même métier. Mêmes faits, mêmes preuves, même formulaire — compositions, typographies et usages de la couleur retravaillés de zéro.</p>
-      <p class="note">Générées avec le skill impeccable : pas de sur-titre au-dessus des titres, pas de rangee de cartes, textures en traits, un seul moment animé par page, contrastes vérifiés AA.</p>
+      <span class="eyebrow">Trois propositions</span>
+      <h1>Trois directions haut de gamme, pour le même métier.</h1>
+      <p>Trois façons distinctes de présenter le même artisan. Mêmes faits, mêmes preuves, même formulaire — compositions, typographies et univers colorés entièrement retravaillés. Chaque direction possède sa propre palette, construite autour du rouge carmin de la marque.</p>
+      <p class="note">Galerie en blanc cassé et graphite, Signature en ardoise bleutée, Atelier doux en sauge et vert profond : trois climats différents, un seul rouge #B1141E. Les photographies sont des visuels d'illustration en attendant les chantiers Mercier.</p>
     </section>
 
     <section class="grid wrap">
       <article class="card">
-        <div class="preview"><iframe src="studio-pigment.html" title="Aperçu — Pigment &amp; Contact" loading="lazy" scrolling="no"></iframe></div>
+        <div class="preview"><iframe src="studio-pigment.html" title="Aperçu — Galerie" loading="lazy" scrolling="no"></iframe></div>
         <div class="body">
-          <span class="tag">Monde 1 · Peinture</span>
-          <h2>Pigment &amp; Contact</h2>
-          <p>Le pigment comme matière : la photo est recouverte d’un hachurage dessiné, le bandeau de preuves devient un aplat carmin et les finitions sont présentées en liste, pas en cartes. Titrage Familjen Grotesk.</p>
+          <span class="tag">Direction 1 · Éditorial</span>
+          <h2>Galerie</h2>
+          <p>Esprit magazine de décoration : grande photographie, titrage serif Newsreader et beaucoup d'air. Le rouge carmin ne sert qu'aux actions et aux accroches.</p>
           <div class="chips">
+            <span class="chip"><span class="dot" style="background:#FDFAF6;"></span>#FDFAF6</span>
             <span class="chip"><span class="dot" style="background:#FFFFFF;"></span>#FFFFFF</span>
-            <span class="chip"><span class="dot" style="background:#F2E9DC;"></span>#F2E9DC</span>
-            <span class="chip"><span class="dot" style="background:#595553;"></span>#595553</span>
+            <span class="chip"><span class="dot" style="background:#464240;"></span>#464240</span>
             <span class="chip"><span class="dot" style="background:#B1141E;"></span>#B1141E</span>
           </div>
           <div class="actions">
@@ -90,15 +95,15 @@
       </article>
 
       <article class="card">
-        <div class="preview"><iframe src="studio-gabarit.html" title="Aperçu — Le Gabarit" loading="lazy" scrolling="no"></iframe></div>
+        <div class="preview"><iframe src="studio-gabarit.html" title="Aperçu — Signature" loading="lazy" scrolling="no"></iframe></div>
         <div class="body">
-          <span class="tag">Monde 2 · Artisanat</span>
-          <h2>Le Gabarit</h2>
-          <p>Le relevé de chantier : cotes, repères, vue A / B / C des finitions, étapes numérotées. Le monospace sert les données réelles (surface, délai, références), pas de la décoration. Titrage Bricolage Grotesque.</p>
+          <span class="tag">Direction 2 · Architectural</span>
+          <h2>Signature</h2>
+          <p>Une grille tenue et des sections numérotées. Titrage géométrique Archivo, filets fins et hiérarchie immédiate. Palette ardoise bleutée relevée de rouge carmin : l'axe technique et l'entreprise établie.</p>
           <div class="chips">
-            <span class="chip"><span class="dot" style="background:#FFFFFF;"></span>#FFFFFF</span>
-            <span class="chip"><span class="dot" style="background:#F0EFEC;"></span>#F0EFEC</span>
-            <span class="chip"><span class="dot" style="background:#34302D;"></span>#34302D</span>
+            <span class="chip"><span class="dot" style="background:#F4F6F7;"></span>#F4F6F7</span>
+            <span class="chip"><span class="dot" style="background:#E7EEF1;"></span>#E7EEF1</span>
+            <span class="chip"><span class="dot" style="background:#2F5568;"></span>#2F5568</span>
             <span class="chip"><span class="dot" style="background:#B1141E;"></span>#B1141E</span>
           </div>
           <div class="actions">
@@ -109,15 +114,15 @@
       </article>
 
       <article class="card">
-        <div class="preview"><iframe src="studio-masque.html" title="Aperçu — Le Trait Masqué" loading="lazy" scrolling="no"></iframe></div>
+        <div class="preview"><iframe src="studio-masque.html" title="Aperçu — Atelier doux" loading="lazy" scrolling="no"></iframe></div>
         <div class="body">
-          <span class="tag">Monde 3 · Signature</span>
-          <h2>Le Trait Masqué</h2>
-          <p>La limite de masquage comme motif : un trait carmin traverse la page, le premier écran est coupé net, l’avant/après se partage sur la même ligne. Titrage Anton, capitales espacées.</p>
+          <span class="tag">Direction 3 · Résidentiel</span>
+          <h2>Atelier doux</h2>
+          <p>Chaleureux et apaisant : cartes arrondies 16 px, triptyque photo et finitions. Même dessin, palette sauge et vert profond relevée de rouge carmin : une ambiance de logement habité, soigné.</p>
           <div class="chips">
-            <span class="chip"><span class="dot" style="background:#FFFFFF;"></span>#FFFFFF</span>
-            <span class="chip"><span class="dot" style="background:#F2E9DC;"></span>#F2E9DC</span>
-            <span class="chip"><span class="dot" style="background:#464240;"></span>#464240</span>
+            <span class="chip"><span class="dot" style="background:#F2F5F0;"></span>#F2F5F0</span>
+            <span class="chip"><span class="dot" style="background:#E6EEE3;"></span>#E6EEE3</span>
+            <span class="chip"><span class="dot" style="background:#2B3630;"></span>#2B3630</span>
             <span class="chip"><span class="dot" style="background:#B1141E;"></span>#B1141E</span>
           </div>
           <div class="actions">
@@ -130,7 +135,7 @@
   </main>
 
   <div class="foot wrap">
-    Photographies : visuels d’illustration (crédits dans assets/stock/credits.json). Logo définitif, e-mail et mentions légales restent à confirmer par l’entreprise.
+    Photographies : visuels d'illustration (crédits dans assets/stock/credits.json). Logo définitif, e-mail et mentions légales restent à confirmer par l'entreprise.
   </div>
 </body>
 </html>
