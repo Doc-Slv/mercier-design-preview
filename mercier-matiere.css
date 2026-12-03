@@ -1,0 +1,148 @@
+/* Mercier Peinture et Rénovation, direction « Matière ».
+   Tout est rangé sous la classe .ma : la feuille n’agit que dans ce bloc.
+   Police : voir la balise <link> Google Fonts dans index.html. */
+.ma{margin:0;background:#e2e4dd}
+.ma a{color:#3b4636}
+.ma a:hover{color:#23271f}
+.ma{font-family:"Hanken Grotesk",system-ui,sans-serif;color:#23271f;background:#e2e4dd;font-size:17px;line-height:1.6}
+.ma *{box-sizing:border-box}
+.ma h1,.ma h2,.ma h3,.ma p,.ma ul,.ma ol,.ma figure{margin:0;padding:0}
+.ma ul,.ma ol{list-style:none}
+.ma .serif{font-family:"Young Serif",Georgia,serif;font-weight:400;letter-spacing:-0.01em}
+.ma .wrap{max-width:1280px;margin:0 auto;padding:0 56px}
+.ma .sec{padding:120px 0}
+.ma .doux{color:#4b5146}
+.ma .kick{font-size:15px;font-weight:600;color:#4f5d49;display:flex;align-items:center;gap:10px}
+.ma .kick i{width:28px;height:2px;background:#4f5d49;display:inline-block}
+.ma .pill{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:1.5px solid #23271f;color:#23271f;background:transparent}
+.ma .pill--plein{background:#4f5d49;border-color:#4f5d49;color:#ffffff}
+.ma .pill--plein:hover{background:#3b4636;color:#ffffff}
+.ma .pill svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ma .nav{display:flex;align-items:center;gap:34px;padding:26px 0}
+.ma .logo{margin-right:auto;text-decoration:none;color:#23271f}
+.ma .logo b{display:block;font-family:"Young Serif",Georgia,serif;font-weight:400;font-size:30px;line-height:1}
+.ma .logo span{display:block;font-size:12px;font-weight:600;color:#4f5d49;margin-top:4px}
+.ma .nav-l{display:flex;gap:28px;font-size:15px;font-weight:500}
+.ma .nav-l a{text-decoration:none;color:#23271f}
+.ma .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,0.9fr);gap:64px;align-items:end;padding:48px 0 0}
+.ma .hero h1{font-size:96px;line-height:1;margin:28px 0 28px}
+.ma .hero-lead{font-size:20px;line-height:1.55;max-width:30em}
+.ma .hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.ma .hero-zone{margin-top:28px;font-size:15px;color:#4b5146}
+.ma .arche{position:relative;height:660px;border-radius:999px 999px 0 0;background:#8f9388;overflow:hidden}
+.ma .arche svg{position:absolute;inset:0;width:100%;height:100%}
+.ma .arche p{position:absolute;left:36px;right:36px;bottom:30px;font-size:14px;line-height:1.45;color:#23271f}
+.ma .arche p b{display:block}
+.ma .sceau{position:absolute;left:-58px;bottom:150px;width:164px;height:164px;border-radius:50%;background:#b1141e;color:#ffffff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 0 0 10px #e2e4dd}
+.ma .sceau b{font-family:"Young Serif",Georgia,serif;font-weight:400;font-size:52px;line-height:1}
+.ma .sceau span{font-size:13px;line-height:1.3;margin-top:6px;max-width:9em}
+.ma .hero-arche{position:relative}
+.ma .preuves{background:#eff0eb;padding:56px 0}
+.ma .preuves ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px}
+.ma .preuves li{display:grid;gap:8px}
+.ma .preuves b{font-family:"Young Serif",Georgia,serif;font-weight:400;font-size:34px;line-height:1.05}
+.ma .preuves span{font-size:15px;line-height:1.5;color:#4b5146}
+.ma .t2{font-size:64px;line-height:1.04}
+.ma .intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:end;margin-bottom:56px}
+.ma .intro p{font-size:19px;line-height:1.55;color:#4b5146;max-width:30em}
+.ma .coupe{background:#eff0eb;border-radius:28px;padding:40px 40px 32px}
+.ma .coupe svg{display:block;width:100%;height:auto;border-radius:16px}
+.ma .coupe-et{display:grid;grid-template-columns:360fr 180fr 220fr 180fr 260fr;gap:0;margin-top:24px}
+.ma .coupe-et li{padding-right:18px}
+.ma .coupe-et b{display:block;font-family:"Young Serif",Georgia,serif;font-weight:400;font-size:22px;line-height:1.15;margin-bottom:6px}
+.ma .coupe-et span{display:block;font-size:14px;line-height:1.45;color:#4b5146}
+.ma .coupe-et em{font-style:normal;font-weight:700;color:#4f5d49;display:block;font-size:13px;margin-bottom:4px}
+.ma .aspi{margin-top:28px;display:flex;gap:16px;align-items:center;padding:18px 22px;border-radius:999px;background:#4f5d49;color:#ffffff;font-size:16px;font-weight:500;width:fit-content;max-width:100%}
+.ma .aspi svg{width:26px;height:26px;flex:none;fill:none;stroke:#ffffff;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ma .fins{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.ma .fin{display:grid;gap:14px;align-content:start}
+.ma .fin-a{height:300px;border-radius:999px 999px 0 0;overflow:hidden;position:relative}
+.ma .fin-a svg{position:absolute;inset:0;width:100%;height:100%}
+.ma .fin h3{font-family:"Young Serif",Georgia,serif;font-weight:400;font-size:26px;line-height:1.1}
+.ma .fin p{font-size:15px;line-height:1.5;color:#4b5146}
+.ma .fin .pour{font-size:14px;font-weight:600;color:#23271f}
+.ma .note{margin-top:40px;font-size:14px;color:#4b5146;display:flex;gap:12px;align-items:flex-start;max-width:52em}
+.ma .note svg{width:20px;height:20px;flex:none;fill:none;stroke:#4f5d49;stroke-width:1.7;margin-top:2px}
+.ma .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.ma .carte{background:#eff0eb;border-radius:28px;padding:40px;display:grid;grid-template-columns:150px minmax(0,1fr);gap:32px;align-items:start}
+.ma .carte-a{height:190px;border-radius:999px 999px 0 0;background:#8f9388}
+.ma .carte h3{font-family:"Young Serif",Georgia,serif;font-weight:400;font-size:34px;line-height:1.05;margin-bottom:12px}
+.ma .carte p{color:#4b5146;font-size:16px}
+.ma .carte ul{margin-top:16px;display:grid;gap:6px;font-size:15px;font-weight:500}
+.ma .carte li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#4f5d49;margin-right:12px;transform:translateY(-1px)}
+.ma .piece{background:#3b4636;color:#e2e4dd;border-radius:40px 40px 0 0}
+.ma .piece .t2{color:#ffffff}
+.ma .piece .intro p{color:#cdd3c7}
+.ma .etapes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;position:relative}
+.ma .etape{display:grid;gap:18px}
+.ma .etape-a{height:260px;border-radius:999px 999px 0 0;border:1.5px solid #b9c2b2;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px}
+.ma .etape-a b{font-family:"Young Serif",Georgia,serif;font-weight:400;font-size:72px;line-height:1;color:#ffffff}
+.ma .etape-a svg{width:40px;height:40px;fill:none;stroke:#e2e4dd;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.ma .etape h3{font-family:"Young Serif",Georgia,serif;font-weight:400;font-size:28px;color:#ffffff}
+.ma .etape p{font-size:16px;color:#cdd3c7}
+.ma .plus3{margin-top:56px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;border-top:1px solid #5b6855;padding-top:32px}
+.ma .plus3 b{display:block;color:#ffffff;font-size:17px;margin-bottom:4px}
+.ma .plus3 span{color:#cdd3c7;font-size:15px}
+.ma .promesse{background:#3b4636;padding:0 0 120px}
+.ma .promesse-c{background:#e2e4dd;border-radius:40px;padding:88px 64px;text-align:center;display:grid;justify-items:center;gap:24px}
+.ma .promesse-c h2{font-size:80px;line-height:1.02;max-width:12em}
+.ma .promesse-c p{font-size:20px;line-height:1.55;color:#4b5146;max-width:30em}
+.ma .zone{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
+.ma .communes{margin-top:36px;display:grid;gap:4px}
+.ma .communes li{font-family:"Young Serif",Georgia,serif;font-size:40px;line-height:1.2;display:flex;align-items:baseline;gap:16px}
+.ma .communes li i{width:12px;height:12px;border-radius:50%;background:#4f5d49;display:inline-block;flex:none;transform:translateY(-6px)}
+.ma .communes .dev{color:#4b5146}
+.ma .communes .dev i{background:transparent;border:1.5px solid #4f5d49}
+.ma .communes .dev small{font-family:"Hanken Grotesk",sans-serif;font-size:15px;font-weight:600}
+.ma .zone-carte{background:#eff0eb;border-radius:28px;padding:28px}
+.ma .zone-carte svg{display:block;width:100%;height:auto}
+.ma .zone-cap{font-size:13px;color:#4b5146;margin-top:10px}
+.ma .pros{background:#eff0eb;border-radius:28px;padding:56px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:56px;align-items:start}
+.ma .pros ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 36px}
+.ma .pros li b{display:block;font-family:"Young Serif",Georgia,serif;font-weight:400;font-size:24px;margin-bottom:4px}
+.ma .pros li span{font-size:15px;color:#4b5146}
+.ma .devis{display:grid;grid-template-columns:minmax(0,0.8fr) minmax(0,1.2fr);gap:64px;align-items:start}
+.ma .contact{margin-top:32px;display:grid;gap:14px;font-size:17px;font-weight:600}
+.ma .contact span{display:flex;gap:12px;align-items:center}
+.ma .contact svg{width:22px;height:22px;fill:none;stroke:#4f5d49;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ma .contact em{font-style:normal;font-weight:400;color:#4b5146}
+.ma .form{background:#f8f8f5;border-radius:28px;padding:48px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.ma .champ{display:grid;gap:8px;align-content:start}
+.ma .champ--l{grid-column:1/-1}
+.ma .champ label,.ma .champ legend{font-size:15px;font-weight:600;padding:0}
+.ma .champ input,.ma .champ select,.ma .champ textarea{font:400 17px/1.4 "Hanken Grotesk",sans-serif;color:#23271f;background:#ffffff;border:1.5px solid #8a8e84;border-radius:14px;padding:14px 16px;width:100%}
+.ma .champ textarea{min-height:130px;resize:vertical}
+.ma .champ small{font-size:14px;color:#4b5146}
+.ma .champ fieldset{border:0;margin:0;padding:0;display:grid;gap:10px}
+.ma .puces{display:flex;flex-wrap:wrap;gap:10px}
+.ma .puce{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #8a8e84;font-size:15px;font-weight:600;background:#ffffff}
+.ma .puce input{width:18px;height:18px;accent-color:#4f5d49;margin:0}
+.ma .form-pied{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;padding-top:8px}
+.ma .form-pied p{font-size:14px;color:#4b5146;max-width:26em}
+.ma .foot{background:#23271f;color:#e2e4dd;padding:80px 0 40px}
+.ma .foot-g{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:40px}
+.ma .foot b{display:block;font-size:15px;color:#ffffff;margin-bottom:10px}
+.ma .foot li,.ma .foot p{font-size:15px;line-height:1.75;color:#c3c8bd}
+.ma .foot .afaire{font-style:italic}
+.ma .foot-bas{margin-top:56px;padding-top:24px;border-top:1px solid #3d4237;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:14px;color:#c3c8bd}
+@media (max-width:760px){
+.ma .wrap{padding:0 22px}
+.ma .sec{padding:72px 0}
+.ma .nav-l{display:none}
+.ma .hero,.ma .intro,.ma .duo,.ma .zone,.ma .pros,.ma .devis{grid-template-columns:minmax(0,1fr);gap:36px}
+.ma .hero h1{font-size:50px}
+.ma .arche{height:420px}
+.ma .sceau{left:auto;right:16px;bottom:auto;top:16px;width:120px;height:120px}
+.ma .sceau b{font-size:38px}
+.ma .preuves ul,.ma .fins,.ma .etapes,.ma .plus3,.ma .pros ul{grid-template-columns:minmax(0,1fr)}
+.ma .t2{font-size:40px}
+.ma .coupe{padding:20px}
+.ma .coupe-et{grid-template-columns:minmax(0,1fr);gap:14px}
+.ma .carte{grid-template-columns:minmax(0,1fr);padding:28px}
+.ma .promesse-c{padding:56px 24px}
+.ma .promesse-c h2{font-size:44px}
+.ma .communes li{font-size:28px}
+.ma .pros{padding:28px}
+.ma .form{grid-template-columns:minmax(0,1fr);padding:24px}
+.ma .foot-g{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+}

@@ -1,0 +1,156 @@
+/* Mercier Peinture et Rénovation, direction « Le Nuancier ».
+   Tout est rangé sous la classe .nu : la feuille n’agit que dans ce bloc.
+   Police : voir la balise <link> Google Fonts dans index.html. */
+.nu{margin:0;background:#ffffff}
+.nu a{color:#1d2125}
+.nu a:hover{color:#b1141e}
+.nu{overflow-x:hidden;font-family:"Familjen Grotesk","Helvetica Neue",Arial,sans-serif;color:#1d2125;background:#ffffff;font-size:17px;line-height:1.55}
+.nu *{box-sizing:border-box}
+.nu h1,.nu h2,.nu h3,.nu p,.nu ul,.nu ol,.nu figure{margin:0;padding:0}
+.nu ul,.nu ol{list-style:none}
+.nu .wrap{max-width:1300px;margin:0 auto;padding:0 56px}
+.nu .sec{padding:112px 0}
+.nu .gris{color:#4a5056}
+.nu .t2{font-size:60px;line-height:0.98;font-weight:700;letter-spacing:-0.03em}
+.nu .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;font-weight:600;font-size:16px;text-decoration:none;background:#1d2125;color:#ffffff;border:2px solid #1d2125}
+.nu .btn:hover{background:#b1141e;border-color:#b1141e;color:#ffffff}
+.nu .btn--trait{background:transparent;color:#1d2125}
+.nu .btn--trait:hover{background:#1d2125;color:#ffffff;border-color:#1d2125}
+.nu .btn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.nu .nav{display:flex;align-items:center;gap:30px;padding:22px 0;border-bottom:1px solid #e4e4e0}
+.nu .logo{margin-right:auto;display:flex;align-items:center;gap:12px;text-decoration:none;color:#1d2125;font-weight:700;font-size:21px;letter-spacing:-0.02em}
+.nu .logo i{display:grid;grid-template-columns:repeat(3,10px);grid-template-rows:repeat(2,10px)}
+.nu .logo i b{display:block}
+.nu .nav-l{display:flex;gap:26px;font-size:15px;font-weight:500}
+.nu .nav-l a{text-decoration:none}
+.nu .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding:72px 0 88px}
+.nu .kick{font-size:16px;font-weight:600;display:flex;align-items:center;gap:10px}
+.nu .kick i{width:14px;height:14px;background:#b1141e;display:inline-block}
+.nu .hero h1{font-size:92px;line-height:0.94;font-weight:700;letter-spacing:-0.035em;margin:26px 0 28px}
+.nu .hero-lead{font-size:20px;line-height:1.5;color:#4a5056;max-width:28em}
+.nu .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.nu .hero-zone{margin-top:22px;font-size:15px;color:#4a5056}
+.nu .eventail{position:relative;height:600px}
+.nu .carte{position:absolute;left:56%;bottom:44px;width:170px;height:470px;margin-left:-85px;transform-origin:50% 93%;display:flex;flex-direction:column;box-shadow:0 1px 0 rgba(29,33,37,0.08),0 18px 30px -18px rgba(29,33,37,0.45)}
+.nu .carte .c{flex:1}
+.nu .carte .l{background:#ffffff;padding:12px 14px 16px;font-size:12px;line-height:1.35;color:#4a5056;height:118px}
+.nu .carte .l em{font-style:normal;font-weight:600;display:block}
+.nu .carte .l b{display:block;color:#1d2125;font-size:16px;margin:4px 0 2px;letter-spacing:-0.01em}
+.nu .rivet{position:absolute;left:56%;bottom:62px;width:26px;height:26px;margin-left:-13px;border-radius:50%;background:#1d2125;box-shadow:0 0 0 6px #ffffff}
+.nu .etiq{border:2px solid #1d2125}
+.nu .etiq-h{background:#1d2125;color:#ffffff;padding:12px 22px;display:flex;justify-content:space-between;gap:16px;font-size:14px;font-weight:600;flex-wrap:wrap}
+.nu .etiq ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.nu .etiq li{padding:22px 22px 26px;border-right:1px solid #1d2125}
+.nu .etiq li:last-child{border-right:0}
+.nu .etiq small{display:block;font-size:13px;font-weight:600;color:#4a5056;margin-bottom:6px}
+.nu .etiq b{display:block;font-size:30px;line-height:1.02;letter-spacing:-0.02em}
+.nu .etiq li span{display:block;font-size:14px;color:#4a5056;margin-top:8px;line-height:1.45}
+.nu .intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:end;margin-bottom:48px}
+.nu .intro p{font-size:19px;color:#4a5056;max-width:30em}
+.nu .chips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.nu .chip{background:#ffffff;box-shadow:0 0 0 1px #dcdcd6;display:flex;flex-direction:column}
+.nu .chip .c{height:150px}
+.nu .chip .l{padding:16px 18px 22px;font-size:15px;color:#4a5056;line-height:1.45}
+.nu .chip .l em{font-style:normal;font-weight:600;font-size:13px;display:block}
+.nu .chip .l b{display:block;color:#1d2125;font-size:22px;letter-spacing:-0.02em;margin:4px 0 6px;line-height:1.1}
+.nu .chip--grand{grid-column:span 2;grid-row:span 2}
+.nu .chip--grand .c{flex:1;min-height:340px}
+.nu .chip--grand .l b{font-size:34px}
+.nu .chip--large{grid-column:span 3;flex-direction:row}
+.nu .chip--large .c{height:auto;width:46%;display:flex}
+.nu .chip--large .c i{flex:1;display:block}
+.nu .chip--large .l{flex:1;display:flex;flex-direction:column;justify-content:center}
+.nu .tab-w{overflow-x:auto}
+.nu .tab{width:100%;border-collapse:collapse;min-width:760px}
+.nu .tab th,.nu .tab td{padding:18px 16px;text-align:left;border-bottom:1px solid #dcdcd6;font-size:16px;vertical-align:middle}
+.nu .tab thead th{vertical-align:bottom;border-bottom:2px solid #1d2125;font-size:15px}
+.nu .tab thead th i{display:block;width:100%;height:64px;margin-bottom:12px}
+.nu .tab tbody th{font-weight:600;width:30%}
+.nu .tab td{text-align:center;font-size:22px;color:#1d2125}
+.nu .tab td small{display:block;font-size:12px;color:#4a5056;line-height:1.3}
+.nu .legende{display:flex;flex-wrap:wrap;gap:28px;margin-top:18px;font-size:14px;color:#4a5056}
+.nu .legende b{color:#1d2125;font-size:18px;margin-right:6px}
+.nu .piece{background:#f4f4f1}
+.nu .piece-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
+.nu .pile{position:relative;height:440px}
+.nu .pile .carte2{position:absolute;width:40%;height:340px;display:flex;flex-direction:column;box-shadow:0 18px 30px -18px rgba(29,33,37,0.45)}
+.nu .pile .carte2 .c{flex:1;display:flex;align-items:flex-start;padding:18px;font-size:56px;font-weight:700;letter-spacing:-0.03em;line-height:1}
+.nu .pile .carte2 .l{background:#ffffff;padding:14px 18px 18px;font-size:14px;color:#4a5056;line-height:1.4}
+.nu .pile .carte2 .l b{display:block;color:#1d2125;font-size:20px;margin-bottom:2px}
+.nu .liste3{margin-top:28px;display:grid;gap:0;border-top:2px solid #1d2125}
+.nu .liste3 li{display:grid;grid-template-columns:180px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid #dcdcd6;font-size:16px;color:#4a5056}
+.nu .liste3 b{color:#1d2125;font-size:17px}
+.nu .promesse{background:#b1141e;color:#ffffff;padding:104px 0}
+.nu .promesse-g{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,0.7fr);gap:56px;align-items:end}
+.nu .promesse h2{font-size:104px;line-height:0.92;font-weight:700;letter-spacing:-0.04em}
+.nu .promesse p{font-size:21px;line-height:1.5}
+.nu .btn--blanc{background:#ffffff;border-color:#ffffff;color:#b1141e;margin-top:28px}
+.nu .btn--blanc:hover{background:#1d2125;border-color:#1d2125;color:#ffffff}
+.nu .zone-g{display:grid;grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr);gap:64px;align-items:start}
+.nu .communes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.nu .commune{box-shadow:0 0 0 1px #dcdcd6;display:flex;flex-direction:column}
+.nu .commune .c{height:72px;background:#b1141e}
+.nu .commune .l{padding:10px 14px 14px;font-weight:600;font-size:16px;line-height:1.25}
+.nu .commune .l small{display:block;font-weight:500;font-size:13px;color:#4a5056;margin-top:2px}
+.nu .commune--dev{box-shadow:none;border:2px dashed #1d2125}
+.nu .commune--dev .c{background:#ffffff;border-bottom:2px dashed #1d2125;height:70px}
+.nu .pros{background:#2d5b7a;color:#ffffff;padding:88px 0}
+.nu .pros-g{display:grid;grid-template-columns:minmax(0,0.8fr) minmax(0,1.2fr);gap:56px}
+.nu .pros ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:1px solid rgba(255,255,255,0.35)}
+.nu .pros li{padding:20px 20px 22px 0;border-bottom:1px solid rgba(255,255,255,0.35)}
+.nu .pros li b{display:block;font-size:22px;letter-spacing:-0.01em}
+.nu .pros li span{font-size:15px;color:#dbe6ee}
+.nu .devis-g{display:grid;grid-template-columns:minmax(0,0.75fr) minmax(0,1.25fr);gap:64px;align-items:start}
+.nu .contact{margin-top:28px;border-top:2px solid #1d2125}
+.nu .contact li{display:flex;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid #dcdcd6;font-weight:600}
+.nu .contact svg{width:22px;height:22px;fill:none;stroke:#b1141e;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.nu .contact em{font-style:normal;font-weight:400;color:#4a5056}
+.nu .form{border:2px solid #1d2125;padding:40px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.nu .champ{display:grid;gap:8px;align-content:start}
+.nu .champ--l{grid-column:1/-1}
+.nu .champ label,.nu .champ legend{font-weight:600;font-size:15px;padding:0}
+.nu .champ input,.nu .champ select,.nu .champ textarea{font:400 17px/1.4 "Familjen Grotesk",sans-serif;color:#1d2125;background:#ffffff;border:1.5px solid #858a8f;padding:13px 14px;width:100%;border-radius:0}
+.nu .champ textarea{min-height:120px;resize:vertical}
+.nu .champ small{font-size:14px;color:#4a5056}
+.nu .champ fieldset{border:0;margin:0;padding:0;display:grid;gap:10px}
+.nu .puces{display:flex;flex-wrap:wrap;gap:8px}
+.nu .puce{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 14px 0 10px;border:1.5px solid #858a8f;font-weight:600;font-size:15px}
+.nu .puce input{width:18px;height:18px;accent-color:#1d2125;margin:0}
+.nu .puce i{width:16px;height:16px;display:inline-block;flex:none}
+.nu .form-pied{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center;border-top:1px solid #dcdcd6;padding-top:20px}
+.nu .form-pied p{font-size:14px;color:#4a5056;max-width:26em}
+.nu .bande{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));height:14px}
+.nu .foot{background:#1d2125;color:#ffffff;padding:72px 0 36px}
+.nu .foot-g{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:40px}
+.nu .foot b{display:block;font-size:15px;margin-bottom:10px}
+.nu .foot li,.nu .foot p{font-size:15px;line-height:1.75;color:#a8afb5}
+.nu .foot a{color:#ffffff}
+.nu .foot .afaire{font-style:italic}
+.nu .foot-bas{margin-top:48px;padding-top:22px;border-top:1px solid #3a4046;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:14px;color:#a8afb5}
+@media (max-width:760px){
+.nu .wrap{padding:0 20px}
+.nu .sec{padding:72px 0}
+.nu .nav-l{display:none}
+.nu .hero,.nu .intro,.nu .piece-g,.nu .promesse-g,.nu .zone-g,.nu .pros-g,.nu .devis-g{grid-template-columns:minmax(0,1fr);gap:32px}
+.nu .hero{padding:40px 0 56px}
+.nu .hero h1{font-size:52px}
+.nu .eventail{height:380px;transform:scale(0.62);transform-origin:50% 100%}
+.nu .etiq ul{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.nu .etiq li{border-bottom:1px solid #1d2125}
+.nu .etiq li:nth-child(2n){border-right:0}
+.nu .t2{font-size:40px}
+.nu .chips{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.nu .chip--grand,.nu .chip--large{grid-column:1/-1;grid-row:auto}
+.nu .chip--grand .c{min-height:200px}
+.nu .chip--large{flex-direction:column}
+.nu .chip--large .c{width:100%;height:90px}
+.nu .pile{height:330px}
+.nu .pile .carte2{height:260px}
+.nu .pile .carte2 .c{font-size:40px}
+.nu .liste3 li{grid-template-columns:minmax(0,1fr);gap:4px}
+.nu .promesse h2{font-size:56px}
+.nu .communes{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.nu .pros ul{grid-template-columns:minmax(0,1fr)}
+.nu .form{grid-template-columns:minmax(0,1fr);padding:22px}
+.nu .foot-g{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+}
